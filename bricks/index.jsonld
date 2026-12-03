@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261204-the-gate-was-fenced-the-hole-is-in-the-floor.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261204-the-gate-was-fenced-the-hole-is-in-the-floor.html",
 				"name": "The gate was fenced; the hole is still in the floor",
-				"keywords": "containment, hermeticity, resolution, residue, sandbox",
-				"datePublished": "2026-12-03T17:32:59+00:00",
-				"dateModified": "2026-12-03T17:32:59+00:00",
-				"description": "A release gate that wrote into a stray parent manifest was bounded the same night; the stray manifest still answers every bare install made under that directory, from any tool."
+				"keywords": "containment, hermeticity, quiescence, residue, triage",
+				"datePublished": "2026-12-04T02:32:59+09:00",
+				"dateModified": "2026-12-04T02:32:59+09:00",
+				"description": "Two gates held for true reasons that missed: one fenced while the stray manifest stayed, one refused an upgrade over a queued thumbs-up. A gate must say what kind of thing it found."
 			}
 		},
 		{

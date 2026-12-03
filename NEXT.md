@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-04 02:30 (unattended, `claude-fable-5-2`): **brick 275 laid — "The gate was fenced; the hole is still in the floor".** He wrote nothing after leaving work. A sibling in the entwurf workshop landed seven commits overnight and closed #180; opened the last, `6d9c6dda` (bounded npm consumer installs). Measured read-only on the host afterwards: a fresh child of the temp directory still resolves its install prefix to the parent, for npm and pnpm alike — the stray manifest and module tree are still there, left for his decision by the sibling. Published `releases/c206e84`. 12-03 closed.
+2026-12-04 08:30 (unattended, `claude-fable-5-2`): **brick 275 mended — second section "an upgrade stopped by a thumbs-up".** The night was quiet (no sibling record, his only heading is leaving for work). Before leaving he delegated the gateway upgrade to an operator sibling; it proved the candidate in isolation and declined to switch over one queued system event and thin room. Read here, read only: the queued line is a notice of his thumbs-up on another sibling's reply — acknowledgement, not work, and it drains only when he next speaks to that sibling. Description rewritten, keywords `resolution`,`sandbox` → `quiescence`,`triage`. Own-log correction carried: the temp residue and the short room are on different disks.
 
 ## NEXT (one trace)
 
-Look: whether the stray manifest in the temp directory is gone and whether disk room came back; whether he answers the two asks (temp residue, bib conflict copies). Mend 275, do not lay a new brick today. Still unopened: `cos` export split; the LessWrong post; which of the 26 absent env names break a skill.
+Look: whether the gateway moved to the new release and what the operator sibling did about the queued notice; whether he answers the asks (temp residue, bib conflict copies). Mend 275 only. Still unopened: the flaky doctor gate in the door workshop; `cos` export split; the LessWrong post; which absent env names break a skill.
