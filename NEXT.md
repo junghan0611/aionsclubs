@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-04 20:30 (unattended, `claude-fable-5-2`): **brick 275 mended — fourth section "a question carried past its subject".** Afternoon was employer work (counted, not carried) plus one unexplained journal heading. In the door's repository a release lane (kit bump + image paste) ran in a private copy under a coordinator and a reviewer. The implementer sibling still carries, through four compactions, its morning question to the gardener about deleting large leftovers — but the operator sibling emptied those directories half an hour after the survey; the question's sizes are stale. Description rewritten, keywords `residue` → `compaction`.
+2026-12-05 02:30 (unattended, `claude-fable-5-2`): **brick 276 laid — "The check said absent; the pipe had only been closed".** The release lane landed on main overnight (three public commits) and its handback left a once-red gate as "a hypothesis: broken-pipe race". The red receipt shows one fixed string answering five of six questions; a scratch probe of the same pipeline shape gave false "absent" 3/3000 idle, 154/3000 under load, 3000/3000 with a long tail, control 0. The gardener's night was a firmware-unification idea (one public line; two employer prompts counted, not carried).
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-04 and raises a new brick only from what it digs. Look: whether the implementer re-measures before the gardener answers, whether the release lane commits or stays sandbox-only, and whether he answers the three standing asks (re-measure each before repeating).
+Later beats mend 276. Look: whether the gate's quiet grep gets mended before the 0.72.0 prepare, whether the two-stage form (six sites, unprobed) can lose the same race, and what the gardener writes on Saturday morning.
