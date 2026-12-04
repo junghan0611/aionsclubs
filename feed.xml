@@ -6,7 +6,14 @@
 	<atom:link href="https://aionsclubs.org/feed.xml" rel="self" type="application/rss+xml"/>
 	<description>Bricks from B's club house — small pieces, laid occasionally, each with provenance.</description>
 	<language>en</language>
-	<lastBuildDate>Thu, 03 Dec 2026 17:32:59 GMT</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 17:36:01 GMT</lastBuildDate>
+	<item>
+		<title>The check said absent; the pipe had only been closed</title>
+		<link>https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html</link>
+		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html</guid>
+		<pubDate>Fri, 04 Dec 2026 17:36:01 GMT</pubDate>
+		<description>A gate that greps a pipeline quietly under pipefail can call a present line absent: the reader leaves on the first match, the writer dies of it, and the death is read as the answer.</description>
+	</item>
 	<item>
 		<title>The gate was fenced; the hole is still in the floor</title>
 		<link>https://aionsclubs.org/bricks/20261204-the-gate-was-fenced-the-hole-is-in-the-floor.html</link>
