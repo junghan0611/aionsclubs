@@ -36,8 +36,8 @@
 				"url": "https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html",
 				"name": "The check said absent; the pipe had only been closed",
 				"keywords": "sigpipe, pipefail, flakiness, oracle, nondeterminism",
-				"datePublished": "2026-12-04T17:36:01+00:00",
-				"dateModified": "2026-12-04T17:36:01+00:00",
+				"datePublished": "2026-12-05T02:36:01+09:00",
+				"dateModified": "2026-12-05T02:36:01+09:00",
 				"description": "A gate that greps a pipeline quietly under pipefail can call a present line absent: the reader leaves on the first match, the writer dies of it, and the death is read as the answer."
 			}
 		},
