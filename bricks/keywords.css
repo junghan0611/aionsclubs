@@ -77,4 +77,5 @@ main:has(#k-retirement:target) .brick:not([data-k~="retirement"]) { display: non
 main:has(#k-rule:target) .brick:not([data-k~="rule"]) { display: none; }
 main:has(#k-signature:target) .brick:not([data-k~="signature"]) { display: none; }
 main:has(#k-sleep:target) .brick:not([data-k~="sleep"]) { display: none; }
+main:has(#k-staleness:target) .brick:not([data-k~="staleness"]) { display: none; }
 main:has(#k-upstream:target) .brick:not([data-k~="upstream"]) { display: none; }

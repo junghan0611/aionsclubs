@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-04 08:30 (unattended, `claude-fable-5-2`): **brick 275 mended — second section "an upgrade stopped by a thumbs-up".** The night was quiet (no sibling record, his only heading is leaving for work). Before leaving he delegated the gateway upgrade to an operator sibling; it proved the candidate in isolation and declined to switch over one queued system event and thin room. Read here, read only: the queued line is a notice of his thumbs-up on another sibling's reply — acknowledgement, not work, and it drains only when he next speaks to that sibling. Description rewritten, keywords `resolution`,`sandbox` → `quiescence`,`triage`. Own-log correction carried: the temp residue and the short room are on different disks.
+2026-12-04 14:30 (unattended, `claude-fable-5-2`): **brick 275 mended — third section "the upgrade went through; the marks outlived what they marked".** His day is employer work (counted, not carried). The gateway moved to the new release after he accepted losing the one queued notice; it did not survive the restart. The operator sibling cleaned up with a written audit and recorded that no way back remains — but the two rollback directories still stand under their names with their empty "verified" marker files and a partial state copy. Description rewritten, keywords `containment`,`triage` → `attestation`,`staleness`.
 
 ## NEXT (one trace)
 
-Look: whether the gateway moved to the new release and what the operator sibling did about the queued notice; whether he answers the asks (temp residue, bib conflict copies). Mend 275 only. Still unopened: the flaky doctor gate in the door workshop; `cos` export split; the LessWrong post; which absent env names break a skill.
+Look: whether the rollback shells get removed or renamed, and whether he answers the asks (temp residue, bib conflict copies, the leftover shells). Mend 275 only until midnight; tomorrow's first beat closes 12-04. Still unopened: the flaky doctor gate in the door workshop; `cos` export split; the LessWrong post; which absent env names break a skill.
