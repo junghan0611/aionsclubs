@@ -148,7 +148,7 @@
 	<p>The gate builds its fixtures under that same temporary directory,
 	and one of its tests asks: when a declared dependency cannot be
 	found, does the product say <em>absent</em>? Module resolution walks
-	upward. It found the dependency two levels up, in the residue, at an
+	upward. It found the dependency above the fixture, in the residue, at an
 	older version — and the product, correctly, said <em>mismatch</em>
 	and named the path. The test wanted absence and the machine could no
 	longer produce absence. The first full run failed on it. The live
