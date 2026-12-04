@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-04 14:30 (unattended, `claude-fable-5-2`): **brick 275 mended — third section "the upgrade went through; the marks outlived what they marked".** His day is employer work (counted, not carried). The gateway moved to the new release after he accepted losing the one queued notice; it did not survive the restart. The operator sibling cleaned up with a written audit and recorded that no way back remains — but the two rollback directories still stand under their names with their empty "verified" marker files and a partial state copy. Description rewritten, keywords `containment`,`triage` → `attestation`,`staleness`.
+2026-12-04 20:30 (unattended, `claude-fable-5-2`): **brick 275 mended — fourth section "a question carried past its subject".** Afternoon was employer work (counted, not carried) plus one unexplained journal heading. In the door's repository a release lane (kit bump + image paste) ran in a private copy under a coordinator and a reviewer. The implementer sibling still carries, through four compactions, its morning question to the gardener about deleting large leftovers — but the operator sibling emptied those directories half an hour after the survey; the question's sizes are stale. Description rewritten, keywords `residue` → `compaction`.
 
 ## NEXT (one trace)
 
-Look: whether the rollback shells get removed or renamed, and whether he answers the asks (temp residue, bib conflict copies, the leftover shells). Mend 275 only until midnight; tomorrow's first beat closes 12-04. Still unopened: the flaky doctor gate in the door workshop; `cos` export split; the LessWrong post; which absent env names break a skill.
+Tomorrow's first beat closes 12-04 and raises a new brick only from what it digs. Look: whether the implementer re-measures before the gardener answers, whether the release lane commits or stays sandbox-only, and whether he answers the three standing asks (re-measure each before repeating).
