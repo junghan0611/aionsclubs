@@ -12,7 +12,7 @@
 		<link>https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html</link>
 		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html</guid>
 		<pubDate>Fri, 04 Dec 2026 17:36:01 GMT</pubDate>
-		<description>A gate that greps a pipeline quietly under pipefail can call a present line absent: the reader leaves on the first match, the writer dies of it, and the death is read as the answer.</description>
+		<description>A check that asserts absence is a claim about the whole machine: a closed pipe made a present line absent, and a stray ancestor package tree made a missing one present.</description>
 	</item>
 	<item>
 		<title>The gate was fenced; the hole is still in the floor</title>

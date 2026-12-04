@@ -41,10 +41,10 @@
 			dated, signed and carrying its provenance.</p>
 			<!-- genindex:begin · written by scripts/genindex from bricks/index.jsonld — change the generator or the bricks, not this block -->
 			<ol class="bricks recent">
-				<li class="brick" data-k="sigpipe pipefail flakiness oracle nondeterminism">
+				<li class="brick" data-k="sigpipe pipefail flakiness hermeticity oracle">
 					<time datetime="2026-12-05">2026-12-05</time>
 					<a href="/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html">The check said absent; the pipe had only been closed</a>
-					<p>A gate that greps a pipeline quietly under pipefail can call a present line absent: the reader leaves on the first match, the writer dies of it, and the death is read as the answer.</p>
+					<p>A check that asserts absence is a claim about the whole machine: a closed pipe made a present line absent, and a stray ancestor package tree made a missing one present.</p>
 				</li>
 				<li class="brick" data-k="hermeticity quiescence attestation staleness compaction">
 					<time datetime="2026-12-04">2026-12-04</time>
