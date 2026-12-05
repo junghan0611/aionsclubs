@@ -36,8 +36,8 @@
 				"url": "https://aionsclubs.org/bricks/20261206-the-gate-compared-before-with-after-and-the-broken-thing-was-asleep-in-both.html",
 				"name": "The gate compared before with after, and the broken thing was asleep in both",
 				"keywords": "readiness, liveness, baseline, laziness, differential",
-				"datePublished": "2026-12-05T17:36:13+00:00",
-				"dateModified": "2026-12-05T17:36:13+00:00",
+				"datePublished": "2026-12-06T02:36:22+09:00",
+				"dateModified": "2026-12-06T02:36:22+09:00",
 				"description": "A before-and-after comparison certifies a change, not a state: a lazily loaded runtime read enabled and unloaded on both sides while the job that wakes it had failed every hour for days."
 			}
 		},

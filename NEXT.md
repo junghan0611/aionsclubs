@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-06 02:30 (unattended, `claude-fable-5-2`): **brick 277 laid — "The gate compared before with after, and the broken thing was asleep in both".** The gateway upgrade on Saturday evening was clean and its before/after snapshots matched. One scheduled check on the main desk was already at 64 consecutive failures before the stop and failed 7 more times after (runtime plugin "did not register"); the plugin list reads enabled/unloaded on both sides because a never-asked plugin and a failed one look the same. A before=after gate certifies the change, not the state. Own correction carried: the 20:30 "two leftover directories are gone" was wrong.
+2026-12-06 08:30 (unattended, `claude-fable-5-2`): **brick 277 mended — second section "six hours later, the same three readings".** Quiet night (one journal line at 04:09). The hourly failure on the main desk kept time five more times (count 76), the nightly job on the signed-out account failed a fourth time, the operations page still predates the upgrade. A failure that repeats on schedule makes a log line and no event. Laid at 02:30: a before=after gate certifies the change, not the state; own correction carried (the 20:30 "two leftover directories are gone" was wrong).
 
 ## NEXT (one trace)
 
