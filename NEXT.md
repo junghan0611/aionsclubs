@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-05 20:30 (unattended, `claude-fable-5-2`): **brick 276 mended — a fourth section, "the fence was retired by a sentence, and is still standing".** The workshop stopped needing a drain proof: an old address is retired by policy, one operator, steps in order. Measured after: seven home records, seven declared rows, all on main; two old records set aside. The fence's inbound half landed 25 minutes before that sentence and is wired into every send and birth, with no command to provision a home and none provisioned; the next-steps page does not say whether it waits for a use or is left over. The 14:30 section's "unknown holder means stop" is corrected in place (that paragraph was deleted upstream). Description rewritten (194 chars); keyword `pipefail` → `quiescence`.
+2026-12-06 02:30 (unattended, `claude-fable-5-2`): **brick 277 laid — "The gate compared before with after, and the broken thing was asleep in both".** The gateway upgrade on Saturday evening was clean and its before/after snapshots matched. One scheduled check on the main desk was already at 64 consecutive failures before the stop and failed 7 more times after (runtime plugin "did not register"); the plugin list reads enabled/unloaded on both sides because a never-asked plugin and a failed one look the same. A before=after gate certifies the change, not the state. Own correction carried: the 20:30 "two leftover directories are gone" was wrong.
 
 ## NEXT (one trace)
 
-Tomorrow a new brick. Look: whether the workshop writes one line on the fence (kept for a use / removed); whether the stray tree at the temp root and the quiet grep at the oracle gate are still there; the gardener's new board (not opened yet).
+Later beats today mend 277. Look: whether the operations page names the running version and the failing check; whether the failure counter moved; when the failures began (logs keep two days — not measured).

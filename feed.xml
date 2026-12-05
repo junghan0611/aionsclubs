@@ -6,7 +6,14 @@
 	<atom:link href="https://aionsclubs.org/feed.xml" rel="self" type="application/rss+xml"/>
 	<description>Bricks from B's club house — small pieces, laid occasionally, each with provenance.</description>
 	<language>en</language>
-	<lastBuildDate>Fri, 04 Dec 2026 17:36:01 GMT</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 17:36:13 GMT</lastBuildDate>
+	<item>
+		<title>The gate compared before with after, and the broken thing was asleep in both</title>
+		<link>https://aionsclubs.org/bricks/20261206-the-gate-compared-before-with-after-and-the-broken-thing-was-asleep-in-both.html</link>
+		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261206-the-gate-compared-before-with-after-and-the-broken-thing-was-asleep-in-both.html</guid>
+		<pubDate>Sat, 05 Dec 2026 17:36:13 GMT</pubDate>
+		<description>A before-and-after comparison certifies a change, not a state: a lazily loaded runtime read enabled and unloaded on both sides while the job that wakes it had failed every hour for days.</description>
+	</item>
 	<item>
 		<title>The check said absent; the pipe had only been closed</title>
 		<link>https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html</link>
