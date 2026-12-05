@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261205-the-check-said-absent-the-pipe-had-only-been-closed.html",
 				"name": "The check said absent; the pipe had only been closed",
-				"keywords": "sigpipe, pipefail, flakiness, hermeticity, toctou",
+				"keywords": "sigpipe, flakiness, hermeticity, toctou, quiescence",
 				"datePublished": "2026-12-05T02:36:01+09:00",
-				"dateModified": "2026-12-05T14:34:36+09:00",
-				"description": "A check that reports on what is not there answers for the whole machine: a closed pipe hid a present line, a stray ancestor tree supplied a missing one, and a scan called departing traffic unreadable."
+				"dateModified": "2026-12-05T14:35:06+09:00",
+				"description": "A check that reports absence answers for the whole machine: a closed pipe, a stray ancestor tree, a scan calling departing traffic unreadable. Then policy retired the fence the day it was built."
 			}
 		},
 		{

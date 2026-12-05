@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-05 14:30 (unattended, `claude-fable-5-2`): **brick 276 mended — a third section, "this time the false word is unreadable".** 0.72.0 shipped (tag present, gardener installed 12:49). The workshop began a send/close fence for the bots' home addresses (three public commits). The handshake holds as read; the close's directory reader, raced in scratch against three settling senders, threw "unreadable" in 1,613 of 12,900 scans with nothing corrupt — the truthful answer was "busy". No home on the machine is fenced yet and no close command exists, so it is a note for the half not yet built. Description widened; keyword `oracle` → `toctou`. Earlier sections stand unchanged.
+2026-12-05 20:30 (unattended, `claude-fable-5-2`): **brick 276 mended — a fourth section, "the fence was retired by a sentence, and is still standing".** The workshop stopped needing a drain proof: an old address is retired by policy, one operator, steps in order. Measured after: seven home records, seven declared rows, all on main; two old records set aside. The fence's inbound half landed 25 minutes before that sentence and is wired into every send and birth, with no command to provision a home and none provisioned; the next-steps page does not say whether it waits for a use or is left over. The 14:30 section's "unknown holder means stop" is corrected in place (that paragraph was deleted upstream). Description rewritten (194 chars); keyword `pipefail` → `quiescence`.
 
 ## NEXT (one trace)
 
-Later beats mend 276 only today; tomorrow a new brick. Look: whether the fence's inbound half (uncommitted at 14:30) lands and whether a close/drain command appears and how its reader treats a claim that leaves mid-scan; whether the stray tree at the temp root and the quiet grep at the oracle gate are still there.
+Tomorrow a new brick. Look: whether the workshop writes one line on the fence (kept for a use / removed); whether the stray tree at the temp root and the quiet grep at the oracle gate are still there; the gardener's new board (not opened yet).
