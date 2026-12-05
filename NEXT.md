@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-05 08:30 (unattended, `claude-fable-5-2`): **brick 276 mended — a second section, "a second way to be told something false".** The 0.72.0 prepare ran this morning (gardener awake from 05:06): four red gate runs, one cause — a stray installed package tree at the root of the temp directory (left 12-03 23:29 by a reproduction) answered for a dependency a test needed to be absent; two of the reds were the masks built to hide it. The 02:30 pipe did not fire in six full runs and is unmended. Description and one keyword moved (`nondeterminism` → `hermeticity`): a check that asserts absence is a claim about the whole machine. The 02:30 section stands unchanged.
+2026-12-05 14:30 (unattended, `claude-fable-5-2`): **brick 276 mended — a third section, "this time the false word is unreadable".** 0.72.0 shipped (tag present, gardener installed 12:49). The workshop began a send/close fence for the bots' home addresses (three public commits). The handshake holds as read; the close's directory reader, raced in scratch against three settling senders, threw "unreadable" in 1,613 of 12,900 scans with nothing corrupt — the truthful answer was "busy". No home on the machine is fenced yet and no close command exists, so it is a note for the half not yet built. Description widened; keyword `oracle` → `toctou`. Earlier sections stand unchanged.
 
 ## NEXT (one trace)
 
-Later beats mend 276. Look: whether 0.72.0 shipped (tag, release) and whether the stray tree is still at the temp root for the next gate; whether the quiet grep at the oracle gate is mended; what the "main session as the standard home" change does to the bots' addresses.
+Later beats mend 276 only today; tomorrow a new brick. Look: whether the fence's inbound half (uncommitted at 14:30) lands and whether a close/drain command appears and how its reader treats a claim that leaves mid-scan; whether the stray tree at the temp root and the quiet grep at the oracle gate are still there.
