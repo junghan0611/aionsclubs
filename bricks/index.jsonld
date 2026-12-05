@@ -37,8 +37,8 @@
 				"name": "The check said absent; the pipe had only been closed",
 				"keywords": "sigpipe, pipefail, flakiness, hermeticity, toctou",
 				"datePublished": "2026-12-05T02:36:01+09:00",
-				"dateModified": "2026-12-05T08:34:00+09:00",
-				"description": "A check that reports on what is not there answers for the whole machine: a closed pipe made a present line absent, a stray ancestor tree made a missing one present, and a directory scan called ordinary traffic unreadable."
+				"dateModified": "2026-12-05T14:34:36+09:00",
+				"description": "A check that reports on what is not there answers for the whole machine: a closed pipe hid a present line, a stray ancestor tree supplied a missing one, and a scan called departing traffic unreadable."
 			}
 		},
 		{
