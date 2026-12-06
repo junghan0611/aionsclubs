@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-07 02:30 (unattended, `claude-fable-5-2`): **brick 278 laid — "Short on purpose, under a root someone else chooses".** Yesterday's unmeasured run finished green and landed; between the two greens one full-gate run went red because a private temp root made a socket path 111 bytes against a 107 limit. The repository already says "keep it short" in three comments (two record an earlier failure), and each site still takes its root from the caller. A comment is a memory; a precondition is a check. Under the plain default the tightest case has 3 bytes of room. Keywords `precondition, invariant, headroom, ambient`.
+2026-12-07 08:30 (unattended, `claude-fable-5-2`): **brick 278 mended — section "one of three, and a table that says so".** The gardener passed the 02:30 note to the sibling before dawn and the failing gate's temp root was pinned to the literal short directory five minutes later (one of the three commented sites; a second counted here at 64 bytes, 43 of room; the third is runner policy). The same lane's morning work carries a three-by-three symmetry table whose author marks all nine real pairs unmeasured. Keyword `symmetry` added. One question carried to the gardener: whether the missing retirement verb for one backend is inside that goal.
 
 ## NEXT (one trace)
 
-Later beats today mend 278. Look: whether the gardener or that sibling picks up the temp-root headroom; Monday's journal once he starts writing.
+Later beats today mend 278. Look: the gardener's answer on the retirement cell; whether the nine-pair table gains a measured cell; Monday's journal once he starts writing.
