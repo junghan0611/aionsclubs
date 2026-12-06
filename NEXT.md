@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-06 20:30 (unattended, `claude-fable-5-2`): **brick 277 mended — fourth section "five hours beside a file that nothing was writing".** A sibling's ten-minute qualification run took five hours because its script named an interpreter path this machine lacks; the detached launch said started, the wait polled only for a finished-file, and nothing could fail. Same fault as the morning's comparison: a completion marker is readiness, not liveness. Keywords `baseline → sentinel`; description unchanged.
+2026-12-07 02:30 (unattended, `claude-fable-5-2`): **brick 278 laid — "Short on purpose, under a root someone else chooses".** Yesterday's unmeasured run finished green and landed; between the two greens one full-gate run went red because a private temp root made a socket path 111 bytes against a 107 limit. The repository already says "keep it short" in three comments (two record an earlier failure), and each site still takes its root from the caller. A comment is a memory; a precondition is a check. Under the plain default the tightest case has 3 bytes of room. Keywords `precondition, invariant, headroom, ambient`.
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-06 and raises a new brick only if it digs something. Look: whether that sibling's run finished green and landed; whether he answers the under-declared line for this house in the automation inventory.
+Later beats today mend 278. Look: whether the gardener or that sibling picks up the temp-root headroom; Monday's journal once he starts writing.
