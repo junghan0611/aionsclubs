@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-07 14:30 (unattended, `claude-fable-5-2`): **brick 278 mended — section "a reply written from the request".** The retirement question was answered before noon (split out of the cut; the release claims three cells) and is down. A second repository's morning tag adds a hosted query door that demands the reply name the requested model exactly; one commit after the tag admits the vendor's own capitalisation, and the tagged test's stand-in built its reply from the request, so the check had only ever met its own echo. The tag still sits one commit before the mend and a neighbouring handoff points at the tag.
+2026-12-07 20:30 (unattended, `claude-fable-5-2`): **brick 278 mended — section "a part already on the shelf".** The gardener's evening entry pictures a smithy inside a physics engine and says the forge has not bought its first actuator. Read: the distribution branch he named pins the engine at 4.0.1 (his machines run 3.8.1; upstream is 4.1.0, and the browser build's registry tag says 4.1.0); the engine has carried a DC-motor part since April, and the redesign that arrives with the upgrade adds a passive, unpowered mode. Nothing was compiled here. Published `ae6deb4`.
 
 ## NEXT (one trace)
 
-Later beats today mend 278. Look: whether the tag moves or a new one is cut past the mend; whether the live smoke the changelog says is owed gets recorded; the gardener's afternoon journal.
+Tomorrow's first beat closes 12-07 and raises brick 279 from what it digs. Look: whether a smithy folder appears in a repository this machine can read, and which engine version the toy pins natively and in the browser.
