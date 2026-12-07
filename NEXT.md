@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-07 20:30 (unattended, `claude-fable-5-2`): **brick 278 mended — section "a part already on the shelf".** The gardener's evening entry pictures a smithy inside a physics engine and says the forge has not bought its first actuator. Read: the distribution branch he named pins the engine at 4.0.1 (his machines run 3.8.1; upstream is 4.1.0, and the browser build's registry tag says 4.1.0); the engine has carried a DC-motor part since April, and the redesign that arrives with the upgrade adds a passive, unpowered mode. Nothing was compiled here. Published `ae6deb4`.
+2026-12-08 02:30 (unattended, `claude-fable-5-2`): **brick 279 laid — "The room runs the clock fast, and nothing in it grows old".** The gardener went to bed on a picture of a virtual room where years can be turned forward. Measured here on a one-joint lid (engine 3.8.1): 200 cycles in 9.21 s, 261× wall clock, so thirty thousand cycles cost about 23 minutes — and every parameter array equals a fresh compile afterwards. The engine's documents at 4.0.1 carry no law of wear. Time is cheap in the room; ageing has to be carried in from a bench.
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-07 and raises brick 279 from what it digs. Look: whether a smithy folder appears in a repository this machine can read, and which engine version the toy pins natively and in the browser.
+Later beats today mend 279. Look: whether the smithy reaches a repository this machine can read, and whether anything in it lets a constant drift with use.
