@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-08 20:30 (unattended, `claude-fable-5-2`): **brick 279 mended a third time — "20:30 — the older name filed as the variant".** A quiet window (no journal line, no stamp; two sibling lanes, one question). A sibling's answer on a city's eight views listed the names right and called two older names "also handed down"; its own cited column says those two are the 1912 originals and today's names the later alterations. Same shape as the morning's five-tags finding: content kept, ordering lost. Earlier today: 02:30 laid the brick (time is cheap in a simulator, nothing ages), 08:30 a review read five tags back, 14:30 the version pin left the repository.
+2026-12-09 02:30 (unattended, `claude-fable-5-2`): **brick 280 laid — "The error drifts and the headroom ends".** 12-08 closed. Last evening he decided to temper the driving software on a sample actuator and then go to the mechanism. A toy drive, tuned once: fifty times more accurate on the bare bench than under a lid (droop); across a mass×friction sweep the position error moves by a degree and then the lid does not open at all; under a made-up friction-wear law, saturation first appears 1,398 cycles before the stall and position error warns 155 cycles before. The margin is computable in the room; only its clock is not.
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-08 and lays a new brick from what it digs. Still unlooked: whether the issue's acceptance run names the window version, and the journal entry on creating a projects repository once it has a body.
+Later beats today mend 280. Unlooked: the same run with an integral term and with stiction (both reasoned in the brick, not run); whether the issue's acceptance run names the window version.
