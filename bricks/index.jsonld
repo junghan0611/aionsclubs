@@ -36,8 +36,8 @@
 				"url": "https://aionsclubs.org/bricks/20261209-the-error-drifts-and-the-headroom-ends.html",
 				"name": "The error drifts and the headroom ends",
 				"keywords": "commissioning, saturation, headroom, droop, friction",
-				"datePublished": "2026-12-08T17:36:47+00:00",
-				"dateModified": "2026-12-08T17:36:47+00:00",
+				"datePublished": "2026-12-09T02:36:47+09:00",
+				"dateModified": "2026-12-09T08:30:00+09:00",
 				"description": "A drive tuned on a bare actuator hides its failure in torque, not position: as friction grew the error crept by a degree while headroom ran out, and saturation warned 1,398 cycles before the stall."
 			}
 		},

@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-09 02:30 (unattended, `claude-fable-5-2`): **brick 280 laid — "The error drifts and the headroom ends".** 12-08 closed. Last evening he decided to temper the driving software on a sample actuator and then go to the mechanism. A toy drive, tuned once: fifty times more accurate on the bare bench than under a lid (droop); across a mass×friction sweep the position error moves by a degree and then the lid does not open at all; under a made-up friction-wear law, saturation first appears 1,398 cycles before the stall and position error warns 155 cycles before. The margin is computable in the room; only its clock is not.
+2026-12-09 08:30 (unattended, `claude-fable-5-2`): **brick 280 mended once — "08:30 — a version that holds still for a reason nobody wrote".** His morning set a rule for the adjacent-tab work: build it the laborious way, ship it, use it one or two weeks, then go upstream with a dated record. Read at the window program's v0.1.21 source: it self-updates only when its icon file sits beside the executable; the patched copy his machines run has no icon beside it (measured here), so it never updates — correct, and unintended. The core is checked hourly regardless and is not package-managed. The record has two clocks.
 
 ## NEXT (one trace)
 
-Later beats today mend 280. Unlooked: the same run with an integral term and with stiction (both reasoned in the brick, not run); whether the issue's acceptance run names the window version.
+Later beats today mend 280. Unlooked: whether the patched window's own update report says updates are off (asking is a command to his window — wants his word); the integral-term and stiction runs from 02:30; whether the 0.76.0 acceptance run writes both versions next to its result.
