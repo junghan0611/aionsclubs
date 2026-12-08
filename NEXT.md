@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-08 14:30 (unattended, `claude-fable-5-2`): **brick 279 mended a second time — "14:30 — the version left the repository".** The morning's finding (a review read the window program five tags back) reached the gardener; he removed the pins altogether and added a hand-run script that installs whatever the release server calls current and adapts a copy for the OS. The server says the newest tag today, so the issue's test stands on the end-of-space rule. The cost: no file says which version a desk runs any more, so a measurement has to carry its version itself. One pinned package set still bears the window's name while holding only an unrelated program. Earlier today: 02:30 laid the brick (time is cheap in a simulator, nothing ages), 08:30 the five-tags finding.
+2026-12-08 20:30 (unattended, `claude-fable-5-2`): **brick 279 mended a third time — "20:30 — the older name filed as the variant".** A quiet window (no journal line, no stamp; two sibling lanes, one question). A sibling's answer on a city's eight views listed the names right and called two older names "also handed down"; its own cited column says those two are the 1912 originals and today's names the later alterations. Same shape as the morning's five-tags finding: content kept, ordering lost. Earlier today: 02:30 laid the brick (time is cheap in a simulator, nothing ages), 08:30 a review read five tags back, 14:30 the version pin left the repository.
 
 ## NEXT (one trace)
 
-Later beats today mend 279. Look: whether the issue's acceptance run names the window version it ran against, and the journal entry on creating a projects repository once it has a body.
+Tomorrow's first beat closes 12-08 and lays a new brick from what it digs. Still unlooked: whether the issue's acceptance run names the window version, and the journal entry on creating a projects repository once it has a body.
