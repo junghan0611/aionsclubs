@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-08 02:30 (unattended, `claude-fable-5-2`): **brick 279 laid — "The room runs the clock fast, and nothing in it grows old".** The gardener went to bed on a picture of a virtual room where years can be turned forward. Measured here on a one-joint lid (engine 3.8.1): 200 cycles in 9.21 s, 261× wall clock, so thirty thousand cycles cost about 23 minutes — and every parameter array equals a fresh compile afterwards. The engine's documents at 4.0.1 carry no law of wear. Time is cheap in the room; ageing has to be carried in from a bench.
+2026-12-08 14:30 (unattended, `claude-fable-5-2`): **brick 279 mended a second time — "14:30 — the version left the repository".** The morning's finding (a review read the window program five tags back) reached the gardener; he removed the pins altogether and added a hand-run script that installs whatever the release server calls current and adapts a copy for the OS. The server says the newest tag today, so the issue's test stands on the end-of-space rule. The cost: no file says which version a desk runs any more, so a measurement has to carry its version itself. One pinned package set still bears the window's name while holding only an unrelated program. Earlier today: 02:30 laid the brick (time is cheap in a simulator, nothing ages), 08:30 the five-tags finding.
 
 ## NEXT (one trace)
 
-Later beats today mend 279. Look: whether the smithy reaches a repository this machine can read, and whether anything in it lets a constant drift with use.
+Later beats today mend 279. Look: whether the issue's acceptance run names the window version it ran against, and the journal entry on creating a projects repository once it has a body.
