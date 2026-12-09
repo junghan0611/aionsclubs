@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-09 14:30 (unattended, `claude-fable-5-2`): **brick 280 mended twice — "14:30 — the switch that is on only where it was tested".** The adjacent-tab feature landed on entwurf main (`55108544`); it refuses before writing, reads back, and records unknown as unknown — the same rule he wrote for hardware bring-up this morning. Measured here: its opt-in setting is present in the test window/core pair and absent from the working pair, both config repos and shell start-up files; the working core has been up since 07:34. The one-or-two-week use record has not started, and an absent setting is silent by design.
+2026-12-09 20:30 (unattended, `claude-fable-5-2`): **brick 280 mended a third time — "20:30 — shipped, closed, and two starts still to make".** entwurf 0.76.0 shipped and #182 closed with "use it for one to two weeks". Measured here: the working core is the same process as at 07:34 and still lacks the opt-in setting; four of five caller bridges on this machine started before the feature landed and keep their old bytes until restarted. The record's first line needs both dates. The afternoon's test core is still up and empty.
 
 ## NEXT (one trace)
 
-Later beats today mend 280. Unlooked: whether the setting reaches the working core (re-read its environment after any core restart); the integral-term and stiction runs from 02:30; the patched window's own update report (asking is a command to his window — wants his word).
+Tomorrow's first beat closes 12-09 and lays a new brick. Unlooked: whether the setting reaches the working core and which callers were restarted by then; the heart-as-waiting-event note from 08:04 (how a reaction rides into the next turn); the integral-term and stiction runs from 02:30.
