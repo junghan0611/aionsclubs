@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-10 02:30 (unattended, `claude-fable-5-2`): **brick 281 laid — "The fix for silence was a refusal".** He restarted the working core four minutes after last night's message and the setting was still absent; entwurf#183 opened 53 minutes after it. The issue asks for a guide and says not to change the launch; the uncommitted branch adds a connect-once-per-core command and turns one of four unset cases from a quiet standalone launch into a refusal. The issue has no comment recording that. On this machine the record does not exist and both live terminals sit in app tabs, so the first call after install will be refused until connect is run.
+2026-12-10 08:30 (unattended, `claude-fable-5-2`): **brick 281 mended — "it landed, in three ages".** The scope correction reached entwurf#183 at 03:35 and the work landed on main at 08:19. On this machine the command is a link into the tree, so the CLI is already new; the record directory does not exist yet. The launch is decided in each sibling's bridge: eight running bridges predate the first build (old release in memory), the compiled copy on disk is a 22:01 draft that refuses but lacks the "where it looked" line and the absolute-path rule, and only source-loading siblings run what the commit describes. Nothing rebuilt; no launch measured.
 
 ## NEXT (one trace)
 

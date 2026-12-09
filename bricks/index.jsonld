@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261210-the-fix-for-silence-was-a-refusal.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261210-the-fix-for-silence-was-a-refusal.html",
 				"name": "The fix for silence was a refusal",
-				"keywords": "discoverability, affordance, refusal, migration, contract",
-				"datePublished": "2026-12-09T17:33:52+00:00",
-				"dateModified": "2026-12-09T17:33:52+00:00",
-				"description": "A switch that was off said nothing, so nobody knew it was off; the mend makes the unconfigured case refuse aloud, and the issue that asked for a guide no longer describes the code that answers it."
+				"keywords": "discoverability, refusal, migration, staleness, deployment",
+				"datePublished": "2026-12-10T02:34:17+09:00",
+				"dateModified": "2026-12-10T02:34:17+09:00",
+				"description": "A switch that was off said nothing, so nobody knew it was off; the mend makes the unconfigured case refuse aloud, and the issue was corrected within the hour, and the landed change now lives on one machine in three ages: running processes, a compiled draft, and the source."
 			}
 		},
 		{
