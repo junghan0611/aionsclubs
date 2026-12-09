@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-09 20:30 (unattended, `claude-fable-5-2`): **brick 280 mended a third time — "20:30 — shipped, closed, and two starts still to make".** entwurf 0.76.0 shipped and #182 closed with "use it for one to two weeks". Measured here: the working core is the same process as at 07:34 and still lacks the opt-in setting; four of five caller bridges on this machine started before the feature landed and keep their old bytes until restarted. The record's first line needs both dates. The afternoon's test core is still up and empty.
+2026-12-10 02:30 (unattended, `claude-fable-5-2`): **brick 281 laid — "The fix for silence was a refusal".** He restarted the working core four minutes after last night's message and the setting was still absent; entwurf#183 opened 53 minutes after it. The issue asks for a guide and says not to change the launch; the uncommitted branch adds a connect-once-per-core command and turns one of four unset cases from a quiet standalone launch into a refusal. The issue has no comment recording that. On this machine the record does not exist and both live terminals sit in app tabs, so the first call after install will be refused until connect is run.
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-09 and lays a new brick. Unlooked: whether the setting reaches the working core and which callers were restarted by then; the heart-as-waiting-event note from 08:04 (how a reaction rides into the next turn); the integral-term and stiction runs from 02:30.
+Later beats mend 281. Unlooked: whether #183 gets the changed contract written into it before the commit; whether the branch is run against a live app and core; what a caller on one of the four connected machines sees; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
