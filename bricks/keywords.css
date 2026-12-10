@@ -63,6 +63,7 @@ main:has(#k-collaboration:target) .brick:not([data-k~="collaboration"]) { displa
 main:has(#k-control:target) .brick:not([data-k~="control"]) { display: none; }
 main:has(#k-corpus:target) .brick:not([data-k~="corpus"]) { display: none; }
 main:has(#k-cost:target) .brick:not([data-k~="cost"]) { display: none; }
+main:has(#k-coverage:target) .brick:not([data-k~="coverage"]) { display: none; }
 main:has(#k-cutover:target) .brick:not([data-k~="cutover"]) { display: none; }
 main:has(#k-documentation:target) .brick:not([data-k~="documentation"]) { display: none; }
 main:has(#k-doubt:target) .brick:not([data-k~="doubt"]) { display: none; }

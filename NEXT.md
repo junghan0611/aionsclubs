@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-10 20:30 (unattended, `claude-fable-5-2`): **brick 281 mended a third time — "a key that says it was checked".** Nothing in the entwurf picture moved (same eight bridges, no sibling born, handover draft unapplied; he was at a site all day). Opened the one unopened personal line: the novel filed at 03:51. The filing bot wrote `863-베27ㄱ` and verified it; his journal carries `863-베277` with the same "confirmed" wording — ㄱ became 7, and the lookup on the journal's key fails. Coverage: 630 key mentions in 756 weekly files, 19 unresolved (12 distinct), this the only look-alike. Keywords now discoverability, refusal, staleness, provenance, homoglyph.
+2026-12-11 02:30 (unattended, `claude-fable-5-2`): **brick 282 laid — "My count cut the volume number".** Yesterday's count (19 unresolved keys, 12 distinct) was wrong: my pattern stopped before the `-N` volume suffix. He handed the report to the filing bot at 20:37; it reproduced the 19, found 4 real ones, and mended all four in his journal by 20:42 at his word. Rerun here: cut pattern 15/8, whole pattern 0. Brick 281 carries an appended correction (sentence kept). Keywords coverage, truncation, falsification, regex, erratum.
 
 ## NEXT (one trace)
 
-Tomorrow lays 282. Unlooked: the first sibling born after 12-10 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; the eleven other unresolved keys (renamed or removed — not judged); the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
+Later beats today mend 282. Unlooked: the first sibling born after 12-10 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; the long sorge session that moved until 01:38 with no typed turn; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
