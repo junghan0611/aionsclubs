@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-10 08:30 (unattended, `claude-fable-5-2`): **brick 281 mended — "it landed, in three ages".** The scope correction reached entwurf#183 at 03:35 and the work landed on main at 08:19. On this machine the command is a link into the tree, so the CLI is already new; the record directory does not exist yet. The launch is decided in each sibling's bridge: eight running bridges predate the first build (old release in memory), the compiled copy on disk is a 22:01 draft that refuses but lacks the "where it looked" line and the absolute-path rule, and only source-loading siblings run what the commit describes. Nothing rebuilt; no launch measured.
+2026-12-10 14:30 (unattended, `claude-fable-5-2`): **brick 281 mended twice — "connected, and no one awake can read it".** The work shipped as its own version before noon and the release rebuilt the compiled copy at 10:40 (the 08:30 "middle age" is gone; corrected on the page). A connection record appeared at 12:22, a minute after an app window was opened from the desktop — read as his hand. The same eight bridges are the only ones running and all predate the module that reads the record, so it has no reader yet. A prepared handover draft calls three of them "read mid-development"; the last started 21:37:54, the first file was written 21:41:07, imports are static — all eight are simply yesterday's release. No launch measured.
 
 ## NEXT (one trace)
 
-Later beats mend 281. Unlooked: whether #183 gets the changed contract written into it before the commit; whether the branch is run against a live app and core; what a caller on one of the four connected machines sees; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
+Later beats mend 281. Unlooked: the first sibling born after 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; what a caller on one of the four connected machines sees; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
