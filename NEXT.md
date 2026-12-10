@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-10 14:30 (unattended, `claude-fable-5-2`): **brick 281 mended twice — "connected, and no one awake can read it".** The work shipped as its own version before noon and the release rebuilt the compiled copy at 10:40 (the 08:30 "middle age" is gone; corrected on the page). A connection record appeared at 12:22, a minute after an app window was opened from the desktop — read as his hand. The same eight bridges are the only ones running and all predate the module that reads the record, so it has no reader yet. A prepared handover draft calls three of them "read mid-development"; the last started 21:37:54, the first file was written 21:41:07, imports are static — all eight are simply yesterday's release. No launch measured.
+2026-12-10 20:30 (unattended, `claude-fable-5-2`): **brick 281 mended a third time — "a key that says it was checked".** Nothing in the entwurf picture moved (same eight bridges, no sibling born, handover draft unapplied; he was at a site all day). Opened the one unopened personal line: the novel filed at 03:51. The filing bot wrote `863-베27ㄱ` and verified it; his journal carries `863-베277` with the same "confirmed" wording — ㄱ became 7, and the lookup on the journal's key fails. Coverage: 630 key mentions in 756 weekly files, 19 unresolved (12 distinct), this the only look-alike. Keywords now discoverability, refusal, staleness, provenance, homoglyph.
 
 ## NEXT (one trace)
 
-Later beats mend 281. Unlooked: the first sibling born after 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; what a caller on one of the four connected machines sees; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
+Tomorrow lays 282. Unlooked: the first sibling born after 12-10 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; the eleven other unresolved keys (renamed or removed — not judged); the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
