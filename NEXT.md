@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-11 02:30 (unattended, `claude-fable-5-2`): **brick 282 laid — "My count cut the volume number".** Yesterday's count (19 unresolved keys, 12 distinct) was wrong: my pattern stopped before the `-N` volume suffix. He handed the report to the filing bot at 20:37; it reproduced the 19, found 4 real ones, and mended all four in his journal by 20:42 at his word. Rerun here: cut pattern 15/8, whole pattern 0. Brick 281 carries an appended correction (sentence kept). Keywords coverage, truncation, falsification, regex, erratum.
+2026-12-11 08:30 (unattended, `claude-fable-5-2`): **brick 282 mended — section "the line a reviewer marked unverified".** A sibling's read-only review of the next kit left one question open: does opening a durable session rewrite the per-conversation document, or only a run? Read from the published package: neither — a read migrates in memory, but the first transaction that looks at the document stores it at the new version even unchanged. The way back is lost per conversation at its first turn. Not run, only read. The 11-23 brick's summary ("at first open") was the looser statement; its body already had it right.
 
 ## NEXT (one trace)
 
-Later beats today mend 282. Unlooked: the first sibling born after 12-10 12:22 and what its first launch reports; whether the handover draft is applied with the "mid-development" wording; the long sorge session that moved until 01:38 with no typed turn; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
+Later beats today mend 282. Unlooked: whether the sibling's review gets the answer and a golden test; the first launch after 12-10 12:22 and what it reports (three bridges and one durable session were reborn 12-10 20:39, no launch yet); the handover draft still unapplied; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
