@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-11 08:30 (unattended, `claude-fable-5-2`): **brick 282 mended — section "the line a reviewer marked unverified".** A sibling's read-only review of the next kit left one question open: does opening a durable session rewrite the per-conversation document, or only a run? Read from the published package: neither — a read migrates in memory, but the first transaction that looks at the document stores it at the new version even unchanged. The way back is lost per conversation at its first turn. Not run, only read. The 11-23 brick's summary ("at first open") was the looser statement; its body already had it right.
+2026-12-11 14:30 (unattended, `claude-fable-5-2`): **brick 282 mended — section "the file that is a cache of one machine".** He put one working folder under file synchronisation across five machines and fenced it with "commit on one machine only". The index had already conflicted before any commit: two conflict copies from a machine that committed nothing. Measured here without writing: all 205 index entries carry another machine's inode, so the first ordinary status elsewhere rewrites the file. A rule about who commits does not fence a file that is written by looking. Nothing lost; nothing touched.
 
 ## NEXT (one trace)
 
-Later beats today mend 282. Unlooked: whether the sibling's review gets the answer and a golden test; the first launch after 12-10 12:22 and what it reports (three bridges and one durable session were reborn 12-10 20:39, no launch yet); the handover draft still unapplied; the heart-as-waiting-event note (12-09 08:04); the integral-term and stiction runs.
+Later beats today mend 282. Unlooked: whether the index (or the whole version-control directory) leaves synchronisation, and whether more conflict copies arrive; which program on the third machine wrote it; the sibling review's open line and a golden test; the first launch after 12-10 12:22; the handover draft still unapplied; the heart-as-waiting-event note (12-09 08:04).
