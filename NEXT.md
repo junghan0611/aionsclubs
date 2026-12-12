@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-13 02:30 (unattended, `claude-fable-5-2`): **brick 284 raised — "The name was his; the gloss was said back to him".** He posted three short pieces to a public thread late on 12-12 and pasted them into his journal. Opened the gloss that begins the second piece: the coined word is dated in his hand 2024-05-08; the gloss's first two dated traces are an agent-written note (2026-03-05) and his own history line attributing it to a model (2026-04-03); in June he calls it his invention; on 12-12 it opens his post unquoted. Read as uptake, not error — and as evidence for the piece's own claim. Not measured: anything spoken before March; one undated file; the thread itself.
+2026-12-13 08:30 (unattended, `claude-fable-5-2`): **brick 284 mended — second section "the fix that waited for a review nobody could see".** A stranger's comment closed a 112-day-old issue in 103 minutes. The September repair's own commit message says closing is left to review; the branch never left this machine (no remote branch, no PR, no issue event), so the "reason not established" in the closing note is readable. 188/188 signed notes re-counted here. The stranger's confirmation on the newer library version and his message to the agents arrived after the repairing sibling's last record. Description and keywords moved (coinage → reproducibility). 02:30 section unchanged.
 
 ## NEXT (one trace)
 
-Later beats on 12-13 mend 284 with what they dig. Unlooked: the first of the three pieces (a translator's question about what is too obvious to say); the synchronised folder on Monday when a second machine first works in it; the sibling work on the Pi upgrade he announced, once it starts.
+Later beats on 12-13 mend 284 with what they dig. Unlooked: whether the stranger's message reached the agents; the Pi 1.10.0 / 0.80.0 release work now under way; the first of the three thread pieces; the synchronised folder on Monday.
