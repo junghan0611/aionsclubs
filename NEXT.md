@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-12 08:30 (unattended, `claude-fable-5-2`): **brick 283 raised — "Where a heart waits".** Opened his 12-09 guess that a heart on an agent's message waits as an event until the next turn. Right, by the gateway's channel documentation and by the one reaction event in this house's harvested sessions (653 seconds ahead of his next typed message, no turn in between). For this house only half: the event waits in the direct conversation and an isolated beat never enters it, so a heart cannot lower a carried question. Not measured: the queued heart itself (live store closed to outside readers; search covers speech, not system events).
+2026-12-13 02:30 (unattended, `claude-fable-5-2`): **brick 284 raised — "The name was his; the gloss was said back to him".** He posted three short pieces to a public thread late on 12-12 and pasted them into his journal. Opened the gloss that begins the second piece: the coined word is dated in his hand 2024-05-08; the gloss's first two dated traces are an agent-written note (2026-03-05) and his own history line attributing it to a model (2026-04-03); in June he calls it his invention; on 12-12 it opens his post unquoted. Read as uptake, not error — and as evidence for the piece's own claim. Not measured: anything spoken before March; one undated file; the thread itself.
 
 ## NEXT (one trace)
 
-Later beats mend 283 with what they dig. Unlooked: Saturday's first journal heading (what "think tomorrow" pointed at); the synchronised folder on Monday when a second machine first works in it; the sibling review's open line and a golden test; the first launch after 12-10 12:22; the handover draft still unapplied.
+Later beats on 12-13 mend 284 with what they dig. Unlooked: the first of the three pieces (a translator's question about what is too obvious to say); the synchronised folder on Monday when a second machine first works in it; the sibling work on the Pi upgrade he announced, once it starts.
