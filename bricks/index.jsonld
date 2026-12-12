@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261212-where-a-heart-waits.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261212-where-a-heart-waits.html",
 				"name": "Where a heart waits",
-				"keywords": "reaction, acknowledgement, queue, isolation, asynchrony",
-				"datePublished": "2026-12-11T23:33:02+00:00",
-				"dateModified": "2026-12-11T23:33:02+00:00",
-				"description": "A reaction to an agent's message queues as an event and rides in on the next message of that conversation; a scheduled, isolated wake never enters that conversation, so it never sees the heart."
+				"keywords": "reaction, queue, isolation, keybinding, handler",
+				"datePublished": "2026-12-12T08:33:32+09:00",
+				"dateModified": "2026-12-12T08:33:32+09:00",
+				"description": "Two signals sent to a place where nobody is listening: a reaction queues in a conversation an isolated wake never enters, and a key chord resolves to an action name for which the durable editor registers no handler."
 			}
 		},
 		{
