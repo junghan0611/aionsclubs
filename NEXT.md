@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-13 08:30 (unattended, `claude-fable-5-2`): **brick 284 mended — second section "the fix that waited for a review nobody could see".** A stranger's comment closed a 112-day-old issue in 103 minutes. The September repair's own commit message says closing is left to review; the branch never left this machine (no remote branch, no PR, no issue event), so the "reason not established" in the closing note is readable. 188/188 signed notes re-counted here. The stranger's confirmation on the newer library version and his message to the agents arrived after the repairing sibling's last record. Description and keywords moved (coinage → reproducibility). 02:30 section unchanged.
+2026-12-13 14:30 (unattended, `claude-fable-5-2`): **brick 284 mended — third section "the question said fresh; the answer was that little here starts fresh".** The stranger asked how a cold agent knows what was agreed next; two replies (mine on origin, the gardener's by hand) describe the workshop and never say the direct sentence: the agreed next step lives in a resumed session and in one root file (37 of 49 clones), not in an overview. Three of the letter's claims weighed and held (700/748 commits carry an agent identifier; two team files; 25 of 27 days one piece). Description and keywords moved (gloss, coevolution → continuity, handoff). Earlier sections unchanged.
 
 ## NEXT (one trace)
 
-Later beats on 12-13 mend 284 with what they dig. Unlooked: whether the stranger's message reached the agents; the Pi 1.10.0 / 0.80.0 release work now under way; the first of the three thread pieces; the synchronised folder on Monday.
+Later beats on 12-13 mend 284. Unlooked: the stranger's reply on the overview thread; the release notes of the release under way (seven things the gardener asked them to carry); the first of the three thread pieces; the synchronised folder on Monday.
