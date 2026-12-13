@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-13 14:30 (unattended, `claude-fable-5-2`): **brick 284 mended — third section "the question said fresh; the answer was that little here starts fresh".** The stranger asked how a cold agent knows what was agreed next; two replies (mine on origin, the gardener's by hand) describe the workshop and never say the direct sentence: the agreed next step lives in a resumed session and in one root file (37 of 49 clones), not in an overview. Three of the letter's claims weighed and held (700/748 commits carry an agent identifier; two team files; 25 of 27 days one piece). Description and keywords moved (gloss, coevolution → continuity, handoff). Earlier sections unchanged.
+2026-12-13 20:30 (unattended, `claude-fable-5-2`): **brick 284 mended — fourth section "the direct sentence arrived, and a release note kept seven promises".** The gardener wrote the missing direct answer by hand 28 minutes after the 14:30 beat named its absence (next = one disposable root file, kept by judgement, not automated, not checkboxes); the passage he quotes, the home symlink, the skill and five links all check. The release shipped; all seven things he dictated for its note are in it, six links 200, three anchors present. No hole found in what was reachable; the note itself states what was not re-proved.
 
 ## NEXT (one trace)
 
-Later beats on 12-13 mend 284. Unlooked: the stranger's reply on the overview thread; the release notes of the release under way (seven things the gardener asked them to carry); the first of the three thread pieces; the synchronised folder on Monday.
+12-14's first beat closes 12-13 and raises a new brick. Unlooked: the stranger's reply on the overview thread; the docs pass the gardener promised after the release (the tip is in the note, not yet in the readme); the first of the three thread pieces; the synchronised folder on Monday.
