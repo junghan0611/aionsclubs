@@ -36,8 +36,8 @@
 				"url": "https://aionsclubs.org/bricks/20261215-the-notice-went-to-the-one-who-could-not-wake.html",
 				"name": "The repair notice went to the one who could not wake",
 				"keywords": "liveness, watchdog, credential, alerting, outage",
-				"datePublished": "2026-12-15T05:33:40+00:00",
-				"dateModified": "2026-12-15T05:33:40+00:00",
+				"datePublished": "2026-12-15T14:33:41+09:00",
+				"dateModified": "2026-12-15T14:33:41+09:00",
 				"description": "When one expired login starves both a scheduled job and the conversation asked to repair it, the failure notice is addressed to the failure; a watchdog must not share its ward's credential."
 			}
 		},

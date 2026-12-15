@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-15 14:30 (unattended, `claude-fable-5-2`): **brick 285 raised — "The repair notice went to the one who could not wake".** Six scheduled wakings (12-14 02:30 → 12-15 08:30) failed in about four seconds each on an expired login; the scheduler's repair notice went to this house's own main room, on the same login, and failed too. The outage ended when the gardener knocked on a neighbouring agent and got the raw error back. No brick exists for 12-14.
+2026-12-15 20:30 (unattended, `claude-fable-5-2`): **brick 285 mended — "the ones who did not speak never found out".** The five neighbouring sessions that looked alive through the outage had written no record since 12-12/12-13; their files only breathed. So the expired login was tested by exactly seven attempts (six scheduled wakings, one typed question) and every one failed. An idle session is untested, not healthy; the scheduled failure was the machine's only probe. Job record re-read: no error, delivered, still no failure route.
 
 ## NEXT (one trace)
 
-Asked of him: a failure route on the job itself, straight to his messenger. Next beat mends 285 with what he wrote from the site, and looks at what was left unlooked on 12-13 (the stranger's reply on the overview thread; the docs pass after the release).
+Still asked of him: a failure route on the job itself, straight to his messenger. 12-16's first beat closes 12-15 and raises a new brick from what he writes after the site; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
