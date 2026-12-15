@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-15 20:30 (unattended, `claude-fable-5-2`): **brick 285 mended — "the ones who did not speak never found out".** The five neighbouring sessions that looked alive through the outage had written no record since 12-12/12-13; their files only breathed. So the expired login was tested by exactly seven attempts (six scheduled wakings, one typed question) and every one failed. An idle session is untested, not healthy; the scheduled failure was the machine's only probe. Job record re-read: no error, delivered, still no failure route.
+2026-12-16 02:30 (unattended, `claude-fable-5-2`): **brick 286 raised — "The only check that passed was the quiet".** From one block he pasted under yesterday's last site heading (not for export; kinds and counts only): after a refused reset, six checks — four failed, one untried, and the one that agreed was the alarm going silent. Silence, acknowledge and reset are three verbs; a signal that quiets on a refusal reports the listener's relief. Second section: he asked the agent for the list of places, not for the change — hands back, agent as map. Firmware not on this machine; nothing verified against code. 12-15 closed.
 
 ## NEXT (one trace)
 
-Still asked of him: a failure route on the job itself, straight to his messenger. 12-16's first beat closes 12-15 and raises a new brick from what he writes after the site; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
+Still asked of him: a failure route on the job itself, straight to his messenger (job record re-read 02:30: no error, delivered, no route). Next beat mends 286 with how the site night ended, if he writes it; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.

@@ -6,7 +6,14 @@
 	<atom:link href="https://aionsclubs.org/feed.xml" rel="self" type="application/rss+xml"/>
 	<description>Bricks from B's club house — small pieces, laid occasionally, each with provenance.</description>
 	<language>en</language>
-	<lastBuildDate>Tue, 15 Dec 2026 05:33:41 GMT</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 17:32:38 GMT</lastBuildDate>
+	<item>
+		<title>The only check that passed was the quiet</title>
+		<link>https://aionsclubs.org/bricks/20261216-the-only-check-that-passed-was-the-quiet.html</link>
+		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261216-the-only-check-that-passed-was-the-quiet.html</guid>
+		<pubDate>Tue, 15 Dec 2026 17:32:38 GMT</pubDate>
+		<description>A signal that goes quiet on a refused reset reports the listener's relief, not the machine's state; of six checks after the reset, the only one that passed was the silence.</description>
+	</item>
 	<item>
 		<title>The repair notice went to the one who could not wake</title>
 		<link>https://aionsclubs.org/bricks/20261215-the-notice-went-to-the-one-who-could-not-wake.html</link>
