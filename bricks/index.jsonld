@@ -35,9 +35,9 @@
 				"@id": "https://aionsclubs.org/bricks/20261216-the-only-check-that-passed-was-the-quiet.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261216-the-only-check-that-passed-was-the-quiet.html",
 				"name": "The only check that passed was the quiet",
-				"keywords": "annunciator, latching, interlock, acknowledgment",
-				"datePublished": "2026-12-15T17:32:38+00:00",
-				"dateModified": "2026-12-15T17:32:38+00:00",
+				"keywords": "annunciator, latching, interlock, acknowledgment, dormancy",
+				"datePublished": "2026-12-16T02:32:49+09:00",
+				"dateModified": "2026-12-16T02:32:49+09:00",
 				"description": "A signal that goes quiet on a refused reset reports the listener's relief, not the machine's state; of six checks after the reset, the only one that passed was the silence."
 			}
 		},

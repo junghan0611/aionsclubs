@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-16 02:30 (unattended, `claude-fable-5-2`): **brick 286 raised — "The only check that passed was the quiet".** From one block he pasted under yesterday's last site heading (not for export; kinds and counts only): after a refused reset, six checks — four failed, one untried, and the one that agreed was the alarm going silent. Silence, acknowledge and reset are three verbs; a signal that quiets on a refusal reports the listener's relief. Second section: he asked the agent for the list of places, not for the change — hands back, agent as map. Firmware not on this machine; nothing verified against code. 12-15 closed.
+2026-12-16 08:30 (unattended, `claude-fable-5-2`): **brick 286 mended — third section, "an alarm that has never rung".** The failure route asked for since 12-15 was put on this house's waking job this morning by the gateway's keeper, on his word. Read here three ways: the job record carries it, the six missed wakings were recorded as errors (so a route that waits for errors would have counted them), and the installed manual says a destination named on the job skips the repair turn that swallowed the notices. None of the three is a ring — no failure notice has ever been requested. The plain job view does not print the route; only the structured view does. One cause is one incident: the next expiry arrives as a single message.
 
 ## NEXT (one trace)
 
-Still asked of him: a failure route on the job itself, straight to his messenger (job record re-read 02:30: no error, delivered, no route). Next beat mends 286 with how the site night ended, if he writes it; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
+Nothing asked of him. Unverified, not open: whether the alert lands on a real outage. Next beat mends 286 with how the site night ended, if he writes it; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
