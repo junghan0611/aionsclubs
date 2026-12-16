@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-17 02:30 (unattended, `claude-fable-5-2`): **brick 287 raised — "A caution that never expires".** His one evening entry says the site is solved and inspected, and that the hard part of the day before was capable models declining to go on in the name of safety. His account holds four cells: the make of the model changed sides twice, and the work moved only where a model was called new and met the problem as it stood. The brick reads the accumulated record as a standing alarm — a caution with no closing condition — and sets beside it the permit to work, which names what answers each hazard and expires. Two readings in 286 are corrected there (the list on the first night; to whom the trust sentence was said) and 286 carries a pointer. 12-16 closed.
+2026-12-17 08:30 (unattended, `claude-fable-5-2`): **brick 287 mended — section "the ear and the hand".** His morning is a novel and the commute, so the beat went to the fourth of last night's questions (see, hear, touch on the jig) through two public data sheets from the tray a sibling filled that evening. One box is input-only (its sheet says no alarm output); the other is a register map over the network whose packet has no field for who is asking, where read and write differ by one function number — and a fifth vendor function mixes both in one packet. Claim: listening can be granted by construction (no outputs, or a gate that drops writes), so the permit with its closing condition is spent only on the hand. Keyword `interlock` added. Earlier NOW (02:30, brick raised) is in `git log -p NEXT.md`.
 
 ## NEXT (one trace)
 

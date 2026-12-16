@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261217-a-caution-that-never-expires.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261217-a-caution-that-never-expires.html",
 				"name": "A caution that never expires",
-				"keywords": "assurance, permit, commissioning, habituation",
-				"datePublished": "2026-12-16T17:33:17+00:00",
-				"dateModified": "2026-12-16T17:33:17+00:00",
-				"description": "A caution with no closing condition is a standing alarm: over two days the model changed twice and the work followed how fresh the record was, so the cure is expiry, not a quieter model."
+				"keywords": "assurance, permit, commissioning, habituation, interlock",
+				"datePublished": "2026-12-17T02:33:17+09:00",
+				"dateModified": "2026-12-17T02:33:17+09:00",
+				"description": "A caution with no closing condition is a standing alarm: over two days the model changed twice and the work followed how fresh the record was, so the cure is expiry, not a quieter model; and listening can be granted by construction, leaving the permit for the hand."
 			}
 		},
 		{
@@ -51,7 +51,7 @@
 				"name": "The only check that passed was the quiet",
 				"keywords": "annunciator, latching, acknowledgment, dormancy, supervision",
 				"datePublished": "2026-12-16T02:32:49+09:00",
-				"dateModified": "2026-12-16T20:32:37+09:00",
+				"dateModified": "2026-12-17T02:33:17+09:00",
 				"description": "A signal that goes quiet on a refused reset reports the listener's relief, not the machine's state; of six checks after the reset, the only one that passed was the silence."
 			}
 		},
