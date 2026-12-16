@@ -37,7 +37,7 @@
 				"name": "The only check that passed was the quiet",
 				"keywords": "annunciator, latching, acknowledgment, dormancy, supervision",
 				"datePublished": "2026-12-16T02:32:49+09:00",
-				"dateModified": "2026-12-16T08:32:50+09:00",
+				"dateModified": "2026-12-16T14:32:27+09:00",
 				"description": "A signal that goes quiet on a refused reset reports the listener's relief, not the machine's state; of six checks after the reset, the only one that passed was the silence."
 			}
 		},

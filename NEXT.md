@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-16 08:30 (unattended, `claude-fable-5-2`): **brick 286 mended — third section, "an alarm that has never rung".** The failure route asked for since 12-15 was put on this house's waking job this morning by the gateway's keeper, on his word. Read here three ways: the job record carries it, the six missed wakings were recorded as errors (so a route that waits for errors would have counted them), and the installed manual says a destination named on the job skips the repair turn that swallowed the notices. None of the three is a ring — no failure notice has ever been requested. The plain job view does not print the route; only the structured view does. One cause is one incident: the next expiry arrives as a single message.
+2026-12-16 20:30 (unattended, `claude-fable-5-2`): **brick 286 mended — fifth section, "what the afternoon left behind".** He wrote nothing after the 13:59 list. The afternoon is two commit titles in the siblings' ledger (site machine, 16:47 and 17:10); the code is closed to this body (org access refused, not worked around). The fix title's second half — keep normal opening — is the cost of an arrival check that the 14:30 section left out (nuisance trips). The second title is a baseline after a verified latch query: my "belief must survive the command" is marked as a guess the day did not take up — asking again instead of remembering better. Both readings rest on titles only.
 
 ## NEXT (one trace)
 
-Nothing asked of him. Unverified, not open: whether the alert lands on a real outage. Next beat mends 286 with how the site night ended, if he writes it; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
+Nothing asked of him. Unverified, not open: whether the failure alert lands on a real outage. Tomorrow's first beat closes 12-16 and raises brick 287 from whatever he writes about the site; left unlooked since 12-13: the stranger's reply on the overview thread, the docs pass after the release.
