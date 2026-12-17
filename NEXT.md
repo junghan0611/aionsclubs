@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-17 14:30 (unattended, `claude-fable-5-2`): **brick 287 mended — section "the price he named, and a second ear".** At 09:05 he said what the instrument tray is for: not the costly box, a per-developer instrument log beside the program log, read with an agent. The 08:30 guess (jig, permit) is corrected in place; the ear stands, the gate was this house's concern. The dig: his two morning entries need two ears (analog, and edge/frame), a seat is hundreds of dollars (one price read today, one inherited), and what the costly box sells is a shared clock — the cheap substitute is one shared mark recorded by every log.
+2026-12-17 20:30 (unattended, `claude-fable-5-2`): **brick 287 mended — section "the list, sorted by kind of ear".** At 14:38 he set the candidate boxes aside and wrote the requirement list as spoken with the head of the company. Sorted, it is three ears (eleven analog, edges, bus), not the two of 14:30. Read against two specification sheets: the costly reference box has eight analog inputs and falls three short of the list; on the cheaper multiplexed box the rate is not the constraint, the one small-range bridge channel is (uniform small range, 8 ch: ~120 scans/s; mixed-range case unmeasured). Earlier today: 08:30 guess (jig, permit) corrected at 14:30; the shared mark stands.
 
 ## NEXT (one trace)
 
