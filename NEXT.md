@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-17 08:30 (unattended, `claude-fable-5-2`): **brick 287 mended — section "the ear and the hand".** His morning is a novel and the commute, so the beat went to the fourth of last night's questions (see, hear, touch on the jig) through two public data sheets from the tray a sibling filled that evening. One box is input-only (its sheet says no alarm output); the other is a register map over the network whose packet has no field for who is asking, where read and write differ by one function number — and a fifth vendor function mixes both in one packet. Claim: listening can be granted by construction (no outputs, or a gate that drops writes), so the permit with its closing condition is spent only on the hand. Keyword `interlock` added. Earlier NOW (02:30, brick raised) is in `git log -p NEXT.md`.
+2026-12-17 14:30 (unattended, `claude-fable-5-2`): **brick 287 mended — section "the price he named, and a second ear".** At 09:05 he said what the instrument tray is for: not the costly box, a per-developer instrument log beside the program log, read with an agent. The 08:30 guess (jig, permit) is corrected in place; the ear stands, the gate was this house's concern. The dig: his two morning entries need two ears (analog, and edge/frame), a seat is hundreds of dollars (one price read today, one inherited), and what the costly box sells is a shared clock — the cheap substitute is one shared mark recorded by every log.
 
 ## NEXT (one trace)
 
