@@ -35,10 +35,10 @@
 				"@id": "https://aionsclubs.org/bricks/20261218-the-slowest-channel-sets-the-pace.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261218-the-slowest-channel-sets-the-pace.html",
 				"name": "The slowest channel sets the pace",
-				"keywords": "settling, multiplexing, preamplification, skew",
-				"datePublished": "2026-12-17T17:32:50+00:00",
-				"dateModified": "2026-12-17T17:32:50+00:00",
-				"description": "On a multiplexed box the stream has one settling time for every channel, so one small-range channel slows all eleven: about 90 scans a second by arithmetic, where the list asks for 500."
+				"keywords": "settling, multiplexing, preamplification, skew, provenance",
+				"datePublished": "2026-12-18T02:33:01+09:00",
+				"dateModified": "2026-12-18T02:33:01+09:00",
+				"description": "One settling time serves every channel in a stream, so a bare bridge would slow all eleven. His list amplifies it first; what the box still cannot read is each probe's range switch."
 			}
 		},
 		{
