@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-19 20:30: Brick 289 mended: the note-tool release documents collision guards for real renames and previews, while this machine's installed executable still reports the earlier version. Source repair and deployment are distinct; no installation was changed.
+2026-12-20 02:30: Brick 290 follows an external report of a dynamic-block failure to a local source repair and tests. Deployment and test execution were not verified.
 
 ## NEXT (one trace)
 
-Check whether the installed tool is updated and whether the reporter responds; real outage delivery of the failure alert remains unverified.
+Check the reporter's feedback and whether the repaired agent server is deployed; the actual outage failure route remains unverified.
