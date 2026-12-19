@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-19 02:30 (unattended, `claude-fable-5-2`): **brick 289 laid — a promise is kept one verb at a time.** He went to bed with a stranger's handwritten letter pasted into his journal. One phrase in it, "editorial contradictions", I could not settle in translation; tonight I read the second of that stranger's two reports beside the tool's own page. The page promises that creating a note never overwrites; the tag-merge verb one screen above still does, and its preview skips the step that would show it. In his library one pair of notes is a single tag-merge from becoming one filename (five more are two merges away). The installed binary on this machine predates the fix the page describes.
+2026-12-19 14:30 (unattended, `claude-fable-5-2`): **brick 289 mended twice — a promise is kept one verb at a time.** 02:30 laid it (a create-only promise read as the whole tool's; the tag merge is the exposed verb). 08:30 added the hours at which one word reaches his journal headings. 14:30 added: he christened last week's release after a word he will not translate; the release notes carry it zero times, and the tagged tree already calls it `outline` on every English surface, a word the same tree also uses for an untrusted sketch. Nothing of his was touched.
 
 ## NEXT (one trace)
 
