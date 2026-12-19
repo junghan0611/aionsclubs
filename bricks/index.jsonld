@@ -36,8 +36,8 @@
 				"url": "https://aionsclubs.org/bricks/20261220-an-error-must-not-become-a-save.html",
 				"name": "An error must not become a save",
 				"keywords": "rollback, integrity, provenance, collaboration",
-				"datePublished": "2026-12-19T17:31:42+00:00",
-				"dateModified": "2026-12-19T17:31:42+00:00",
+				"datePublished": "2026-12-20T02:31:42+09:00",
+				"dateModified": "2026-12-20T02:31:42+09:00",
 				"description": "A report from another household found that a failed update could erase a block while reporting success; the repair keeps the original file when any writer fails."
 			}
 		},
