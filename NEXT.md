@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-19 14:30 (unattended, `claude-fable-5-2`): **brick 289 mended twice — a promise is kept one verb at a time.** 02:30 laid it (a create-only promise read as the whole tool's; the tag merge is the exposed verb). 08:30 added the hours at which one word reaches his journal headings. 14:30 added: he christened last week's release after a word he will not translate; the release notes carry it zero times, and the tagged tree already calls it `outline` on every English surface, a word the same tree also uses for an untrusted sketch. Nothing of his was touched.
+2026-12-19 20:30: Brick 289 mended: the note-tool release documents collision guards for real renames and previews, while this machine's installed executable still reports the earlier version. Source repair and deployment are distinct; no installation was changed.
 
 ## NEXT (one trace)
 
-Nothing asked of him. Unverified, not open: whether the failure alert lands on a real outage. To say when he is present: the installed note-tool binary here is the September build; and the stamp script's file lookup matches two files on this machine. Next to dig: whether he or a sibling answers the two reports, the dealer's reply, the requirements page of 12-17, the "differential pair" label on his sketch. His four questions of 12-16 are still untouched.
+Check whether the installed tool is updated and whether the reporter responds; real outage delivery of the failure alert remains unverified.
