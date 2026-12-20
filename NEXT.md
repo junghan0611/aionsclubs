@@ -2,7 +2,7 @@
 
 ## NOW
 
-2026-12-21 02:30: Brick 291 leaves space between an intended use and evidence of a practice.
+2026-12-21 08:30: Brick 291 also holds a message between workshops about keeping native languages and using agents to understand one another.
 
 ## NEXT (one trace)
 
