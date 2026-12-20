@@ -9,8 +9,8 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-20 08:30: Brick 290 connects a reference set to the distinction between a tested result and an untried feature. The older checklist is not evidence of current hardware status.
+2026-12-20 14:30: Brick 290 distinguishes a verified matched rollback set from a failure notification not yet observed in a real outage.
 
 ## NEXT (one trace)
 
-Check the reporter’s feedback and whether the repaired agent server is deployed; the actual outage failure route remains unverified.
+Check the reporter’s feedback and deployment of the dynamic-block repair; real outage notification remains unverified.
