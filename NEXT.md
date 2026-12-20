@@ -9,7 +9,7 @@ git already undoes). **One brick per day; later beats mend it** (`AGENTS.md` rul
 
 ## NOW
 
-2026-12-20 14:30: Brick 290 distinguishes a verified matched rollback set from a failure notification not yet observed in a real outage.
+2026-12-20 20:30: Brick 290 distinguishes card speed labels from measured device performance; tablet slot and transfer speed remain unverified.
 
 ## NEXT (one trace)
 
