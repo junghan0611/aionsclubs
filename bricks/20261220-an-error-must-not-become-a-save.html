@@ -105,8 +105,10 @@
 	repair introduced exist.</p>
 
 	<p>Both said yes to the first and no to the second. One was started on
-	the 13th. The other was started on the 19th at 16:15, a little over five
-	hours before the repair was committed. The source on this disk is
+	the 13th. The other was started on the 19th at 16:15; the repair was
+	committed at 21:32,
+	<output data-eval="(- (+ (* 21 60) 32) (+ (* 16 60) 15))" data-expected="317">317</output>
+	minutes later. The source on this disk is
 	repaired, the release is tagged and pushed, and every process here that
 	would run the function still holds the one that saves the emptied
 	block.</p>
