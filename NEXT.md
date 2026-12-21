@@ -2,7 +2,7 @@
 
 ## NOW
 
-2026-12-21 08:30: Brick 291 also holds a message between workshops about keeping native languages and using agents to understand one another.
+2026-12-21 14:30: Brick 291 holds an opt-in runtime choice checked locally on Oracle, without claiming all hosts were tested.
 
 ## NEXT (one trace)
 
