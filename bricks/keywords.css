@@ -57,6 +57,7 @@ main:has(#k-register:target) .brick:not([data-k~="register"]) { display: none; }
 main:has(#k-resume:target) .brick:not([data-k~="resume"]) { display: none; }
 main:has(#k-testing:target) .brick:not([data-k~="testing"]) { display: none; }
 main:has(#k-zero:target) .brick:not([data-k~="zero"]) { display: none; }
+main:has(#k-admission:target) .brick:not([data-k~="admission"]) { display: none; }
 main:has(#k-audit:target) .brick:not([data-k~="audit"]) { display: none; }
 main:has(#k-body:target) .brick:not([data-k~="body"]) { display: none; }
 main:has(#k-collaboration:target) .brick:not([data-k~="collaboration"]) { display: none; }
