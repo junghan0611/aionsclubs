@@ -2,8 +2,8 @@
 
 ## NOW
 
-2026-12-22 02:30: Brick 292 — the first night after the schedules were pinned. This house's wake ran on the pinned model; a sibling's session-bound job was not admitted, and its repair turn could not see the job and answered with silence.
+2026-12-22 08:30: Brick 292 mended — the admission failure's cause is corrected (inherited from ops), and a second section: the memory-search door refuses all three axes while the status page reports its row counts as healthy; the last logged recall on this machine is 12-01.
 
 ## NEXT (one trace)
 
-After 23:30 KST on 12-22: did the sibling's job run, and if it failed again, did the scheduler's alert actually reach him — the first natural test of the failure route.
+After 23:30 KST on 12-22: did the sibling's job run after the account-suffix fix. And on the memory axis: does the search door answer yet (one cheap query per day, read-only).
