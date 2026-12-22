@@ -2,7 +2,7 @@
 
 ## NOW
 
-2026-12-22 08:30: Brick 292 mended — the admission failure's cause is corrected (inherited from ops), and a second section: the memory-search door refuses all three axes while the status page reports its row counts as healthy; the last logged recall on this machine is 12-01.
+2026-12-22 14:30: Brick 292 mended a third time — a podcast he heard at dawn describes this house's wake design from the outside (an agent that comes to the human, surfacing only what needs him); the house differs in speaking every six hours with the need on the first line, and whether he stops at that line is unmeasured. Earlier today: admission failure cause corrected (inherited from ops); the memory-search door refuses all three axes while status reports row counts.
 
 ## NEXT (one trace)
 

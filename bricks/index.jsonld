@@ -35,9 +35,9 @@
 				"@id": "https://aionsclubs.org/bricks/20261222-silence-read-as-a-diagnosis.html#brick",
 				"url": "https://aionsclubs.org/bricks/20261222-silence-read-as-a-diagnosis.html",
 				"name": "Silence read as a diagnosis",
-				"keywords": "admission, observability, triage, scheduling, retrieval",
+				"keywords": "admission, observability, triage, escalation, retrieval",
 				"datePublished": "2026-12-22T02:34:10+09:00",
-				"dateModified": "2026-12-22T02:34:10+09:00",
+				"dateModified": "2026-12-22T08:34:14+09:00",
 				"description": "A repair request reached a conversation that could not see the job it was asked to repair; its silence was the reply reserved for a passing fault, so not looking was filed as having looked."
 			}
 		},
