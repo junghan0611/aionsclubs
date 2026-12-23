@@ -37,7 +37,7 @@
 				"name": "The receipt that named its own blind spot",
 				"keywords": "provenance, attestation, hermeticity, toolchain, mutation",
 				"datePublished": "2026-12-23T08:34:16+09:00",
-				"dateModified": "2026-12-23T08:34:16+09:00",
+				"dateModified": "2026-12-23T14:32:41+09:00",
 				"description": "A receipt that lists what it did not cover outranks one that only passes: it pinned the runner's interpreter and said outright that whatever the gate spawns by path lies outside it."
 			}
 		},
