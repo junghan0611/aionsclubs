@@ -2,8 +2,8 @@
 
 ## NOW
 
-2026-12-23 14:30: Brick 293 mended (one section). The sibling's release shipped: fourth group 88/88, full check clean at 09:16 KST, v0.81.0 out before noon, scratch freed (21G). His one journal line "installed on the laptop" hid a bug the gate could not see: the health check failed a healthy host whose neutral folder was untrusted; on the qualifying machine that folder is trusted (measured 14:31: user scope, connected). The uncommitted fix adds a third answer, "not measured here", and matches the untrusted text exactly as one Claude Code version prints it. The memory-search door still refuses.
+2026-12-23 20:30: Brick 293 mended (third section). The health-check fix was committed and pushed (CI green, issue closed 14:48 KST) but is not in the package released this morning, so the laptop stays red on that one line until the next release. Measured here at 20:31: the new row reader matches this machine's real answer exactly. He typed nothing after the closing report; year-end dinner, done for the day. Decisions needed: 0.
 
 ## NEXT (one trace)
 
-At the 20:30 beat: was the health-check fix committed and released (read-only, no fetch — say the FETCH_HEAD age). Did the README thinning he asked for land. On the memory axis: one cheap query per day.
+At the next beats: day-close 12-23 on the first beat of 12-24. Did he read the sibling's closing report (any typing in that lane); does the next lane (#170) start. The new workspace for the duet bot — what kind of house it becomes. Memory axis: one cheap query per day.
