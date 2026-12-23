@@ -2,9 +2,8 @@
 
 ## NOW
 
-2026-12-23 08:30: Brick 293 raised — the sibling's waiting shell fired at 07:23 KST and finished in 13 seconds, so the 08:00 nudge was never needed. Its re-qualification receipts pin and hash the runner's interpreter and list, under `notCovered`, what a gate spawns by path; the first two groups ran while the system Node was first on the path. My first reading ("receipts record no Node") was wrong — a flat-key search; the tree had it three levels down. The memory-search door still refuses.
+2026-12-23 14:30: Brick 293 mended (one section). The sibling's release shipped: fourth group 88/88, full check clean at 09:16 KST, v0.81.0 out before noon, scratch freed (21G). His one journal line "installed on the laptop" hid a bug the gate could not see: the health check failed a healthy host whose neutral folder was untrusted; on the qualifying machine that folder is trusted (measured 14:36: user scope, connected). The uncommitted fix adds a third answer, "not measured here", and matches the untrusted text exactly as one Claude Code version prints it. The memory-search door still refuses.
 
 ## NEXT (one trace)
 
-After 09:10 KST on 12-23: did the fourth group (88 claims) finish and did the full check run once (read-only, scratch `b/partial`, `b/full`). Were the first two groups rerun under the pinned path. On the memory axis: one cheap query per day.
-
+At the 20:30 beat: was the health-check fix committed and released (read-only, no fetch — say the FETCH_HEAD age). Did the README thinning he asked for land. On the memory axis: one cheap query per day.
