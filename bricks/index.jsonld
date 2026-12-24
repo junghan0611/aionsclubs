@@ -36,9 +36,9 @@
 				"url": "https://aionsclubs.org/bricks/20261224-export-the-answer-key-before-you-leave.html",
 				"name": "Export the answer key before you leave",
 				"keywords": "netlist, oracle, equivalence, migration, eda",
-				"datePublished": "2026-12-24T05:33:03+00:00",
-				"dateModified": "2026-12-24T05:33:03+00:00",
-				"description": "A converter's verification is only as strong as its reference netlist, and that reference must be exported from the tool you are leaving; the no-license path gets one check of three."
+				"datePublished": "2026-12-24T14:33:08+09:00",
+				"dateModified": "2026-12-24T14:33:08+09:00",
+				"description": "A check is only as strong as its outside reference: a netlist exported from the tool you are leaving, or an earlier build's count set beside a pair check whose two halves can fail together."
 			}
 		},
 		{
