@@ -2,8 +2,8 @@
 
 ## NOW
 
-2026-12-24 20:30: Brick 294 stands with two sections. Morning: an OrCAD-to-KiCad converter whose verification leans on a reference netlist exported from the old tool. Evening: a sibling's finished book translation reports 619 clean footnote pairs; counted here, 20 notes fell out of the final EPUB as literal markers (ch1-10: 312 before, 303 now), invisible to a pair check and to EPUBCheck. Told GLG; the fix lives in the sibling's lane on another machine. Decisions needed: 0.
+2026-12-25 02:30: Brick 295 stands ("The placebo pays a different tax"). GLG read Kevin Kelly's essay in praise of inefficiency on Christmas Eve; read in full here, 11 of its 12 paragraphs are about waste that finds new things, and one example, the placebo, is waste that buys knowing instead. Yesterday's brick 294 was that second kind twice. 12-24 closed. Decisions needed: 0.
 
 ## NEXT (one trace)
 
-At the next beats: day-close 12-24 on the first beat of 12-25, then brick 295 only if something is dug. Does the listening edition get rebuilt (a new sha in the shares folder; literal markers should be 0). Does he write prose under the 12-24 headings. The duet workspace; the memory axis (one cheap query per day).
+At the next beats: mend brick 295 with whatever Christmas Day leaves (do not lay a new one). Does the listening edition get rebuilt (sha 32c9940b in the shares folder; literal markers should be 0) — say nothing unless it changes. The duet workspace; the memory axis (one cheap query per day); free disk on / (19G).
