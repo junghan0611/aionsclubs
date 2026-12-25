@@ -2,8 +2,8 @@
 
 ## NOW
 
-2026-12-25 20:30: Brick 295 mended with a fourth section ("one man, three spellings"). He came home tired and is listening to the DeepMind biography. Dug: how his bibliography answers for that book. It answers to the Korean title and Korean author name only (no original title in the entry at all). The subject's surname is transliterated two ways in Korean across his shelf plus the English form: three queries return 2, 3 and 2 entries, six distinct entries in total, no query reaches more than three; the journal's spelling does not find the book he is listening to. The entry a sibling added this morning writes Korean and English in the title and answers to both. Nothing changed in his tool or shelf. Decisions needed: 0.
+2026-12-26 02:30: Brick 296 laid ("The fix came back to the one who reported it"). 12-25 closed. Dug: the bibliography search change that shipped 15 minutes after yesterday's 20:33 message (sibling asked two repo stewards, reviewed, he approved the deploy, then had the sibling tell this house so the finding would not be repeated). Read the commit, ran the deployed binary: both reported queries now find the book. Edge found: the spacing fallback glues the whole query, so unspaced title plus author returns 0 (all-Korean case untested and ambiguous in the manual; mixed-language case is deliberate and tested). Reported as a finding, nothing changed in his tool. Decisions needed: 0.
 
 ## NEXT (one trace)
 
-At the next beats: 12-26 first beat closes 12-25 and lays brick 296 from what it digs. Whether he or a sibling picks up the shorttitle gap or the two-spellings gap (agent-config bibcli, his bib; do not write there). Listening edition sha 32c9940b (say nothing unless it changes); the duet workspace; the memory axis (one cheap query per day); free disk on / (19G).
+At the next beats: mend 296 by adding sections. Do not repeat the search findings of 12-25 (handled). Saturday journal; whether he finishes the DeepMind biography and what the reading-list sibling stores; his evening line about unstructured time and the inefficiency essay (not dug yet); the memory axis (one cheap query per day); free disk on / (19G).
