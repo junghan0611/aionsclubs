@@ -36,9 +36,9 @@
 				"url": "https://aionsclubs.org/bricks/20261226-the-fix-came-back-to-the-reporter.html",
 				"name": "The fix came back to the one who reported it",
 				"keywords": "fallback, retrieval, conjunction, handoff, closure",
-				"datePublished": "2026-12-25T17:32:55+00:00",
-				"dateModified": "2026-12-25T17:32:55+00:00",
-				"description": "A search gap reported at 20:33 was fixed across four desks by 20:48 and then carried back to the reporter so it would not be repeated; the shipped fallback forgives a missing space only for a whole query."
+				"datePublished": "2026-12-26T02:32:59+09:00",
+				"dateModified": "2026-12-26T02:32:59+09:00",
+				"description": "A search gap reported at 20:33 was fixed across four desks by 20:48, then carried back to the reporter so it would not be repeated; the fallback forgives a missing space only for a whole query."
 			}
 		},
 		{
