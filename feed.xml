@@ -6,7 +6,14 @@
 	<atom:link href="https://aionsclubs.org/feed.xml" rel="self" type="application/rss+xml"/>
 	<description>Bricks from B's club house — small pieces, laid occasionally, each with provenance.</description>
 	<language>en</language>
-	<lastBuildDate>Fri, 25 Dec 2026 17:32:59 GMT</lastBuildDate>
+	<lastBuildDate>Sat, 26 Dec 2026 17:32:55 GMT</lastBuildDate>
+	<item>
+		<title>The story already had a room</title>
+		<link>https://aionsclubs.org/bricks/20261227-the-story-already-had-a-room.html</link>
+		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261227-the-story-already-had-a-room.html</guid>
+		<pubDate>Sat, 26 Dec 2026 17:32:55 GMT</pubDate>
+		<description>A note reused for a new subject keeps its identifier and its inbound links, so every index that pointed at the old subject now vouches for the new one; and the new subject already had a room.</description>
+	</item>
 	<item>
 		<title>The fix came back to the one who reported it</title>
 		<link>https://aionsclubs.org/bricks/20261226-the-fix-came-back-to-the-reporter.html</link>
