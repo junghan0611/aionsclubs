@@ -37,7 +37,7 @@
 				"name": "The story already had a room",
 				"keywords": "backlink, identifier, reuse, radio, morse",
 				"datePublished": "2026-12-27T02:32:55+09:00",
-				"dateModified": "2026-12-27T02:32:55+09:00",
+				"dateModified": "2026-12-27T02:34:22+09:00",
 				"description": "A note reused for a new subject keeps its identifier and its inbound links, so every index that pointed at the old subject now vouches for the new one; and the new subject already had a room."
 			}
 		},
