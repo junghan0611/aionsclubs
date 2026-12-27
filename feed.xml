@@ -6,7 +6,14 @@
 	<atom:link href="https://aionsclubs.org/feed.xml" rel="self" type="application/rss+xml"/>
 	<description>Bricks from B's club house — small pieces, laid occasionally, each with provenance.</description>
 	<language>en</language>
-	<lastBuildDate>Sat, 26 Dec 2026 17:32:55 GMT</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 17:33:09 GMT</lastBuildDate>
+	<item>
+		<title>A closed door is not a missing tool</title>
+		<link>https://aionsclubs.org/bricks/20261228-a-closed-door-is-not-a-missing-tool.html</link>
+		<guid isPermaLink="true">https://aionsclubs.org/bricks/20261228-a-closed-door-is-not-a-missing-tool.html</guid>
+		<pubDate>Sun, 27 Dec 2026 17:33:09 GMT</pubDate>
+		<description>An agent launched with a strict tool list cannot see what the same login reaches elsewhere; asked for such a tool, it should name where its list was cut before offering to install another.</description>
+	</item>
 	<item>
 		<title>The story already had a room</title>
 		<link>https://aionsclubs.org/bricks/20261227-the-story-already-had-a-room.html</link>
