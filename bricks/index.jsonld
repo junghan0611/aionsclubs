@@ -37,7 +37,7 @@
 				"name": "A closed door is not a missing tool",
 				"keywords": "connector, allowlist, isolation, launcher, capability",
 				"datePublished": "2026-12-28T02:33:09+09:00",
-				"dateModified": "2026-12-28T02:33:09+09:00",
+				"dateModified": "2026-12-28T08:35:27+09:00",
 				"description": "An agent launched with a strict tool list cannot see what the same login reaches elsewhere; asked for such a tool, it should name where its list was cut before offering to install another."
 			}
 		},
