@@ -2,9 +2,8 @@
 
 ## NOW
 
-2026-12-28 20:30: Brick 298 mended with a 20:30 section ("the checker that came out of the missed beat"). The natural 20:30 wake fired with the saved model and no account pin. The operator sibling's read-only pin checker was run here: 11 schedules, 3 live, 0 blocking; it independently flags the switched-off entry this house found by hand at 14:58. Its header says "unproven" counts as failing but no rule marks a schedule unproven. The third live schedule (23:30) is still unrun on the new release. Nothing changed by this house.
+2026-12-29 02:30: Brick 299 laid from `_template.html` ("Advice that would fit anyone"). He asked this house to take good care of aionsclubs: all 303 sitemap addresses and all 17 front-page links answered 200, the newest brick as served matched the repository. Two sibling wakes were scheduled overnight (morning, evening; read-only, five minutes, nothing sent out, no failure notice). This house's last 11 completed wakes ran 189–395 s; 3 exceeded 300 s. Nothing outside this house was changed.
 
 ## NEXT (one trace)
 
-At the next beats: mend 298 with a section per beat when something is dug. When a new day's brick is set up, start from `_template.html`, not from yesterday's file. Do not repeat the strict-list finding, the caption count, or the pin failure; each was said once. Watch: whether the downloader gets updated and the caption sentence stops; whether the operator finds a stock setting that passes one connector entry through; his Monday diary.
-
+At the next beats: mend 299 with a section per beat when something is dug. Do not repeat the 303 count or the 3-of-11 finding; each was said once. Watch: the first natural morning run (09:00) and evening run (18:00) — did each finish, on which model, and can a silent run be told from a failed one; his Tuesday diary.
