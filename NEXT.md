@@ -2,9 +2,9 @@
 
 ## NOW
 
-2026-12-29 20:30: Brick 299 mended with a fourth section (20:30, "the evening wake kept quiet, and quiet was read as broken"). The evening sibling wake ran clean and chose silence; he read the silence as a failure and had that sibling's instruction changed to a liveness note every run. Measured here: a silent run and a spoken run are identical in the schedule table but differ in the run record (the spoken one carries a `summary`, the silent one has no such key; n = 1 each). A tool error inside a cleanly-ended run leaves nothing in that record. Nothing outside this house was changed.
+2026-12-30 02:30: Brick 300 laid from the template ("The tags described the shelf"). He added The Plague to his Camus note and judged the note thin and its English tags poor. Measured here: the note's two tags both name the shelf (bib, novel); its one linked neighbour already carries absurd and existentialism; his vocabulary graph answered 6 of 16 words a reader of these books would ask, missed absurdity and epidemic, and returned regiment/decade/era for the homonym that means solidarity. His note and his graph were not touched. 12-29 closed.
 
 ## NEXT (one trace)
 
-Tomorrow's first beat closes 12-29 and lays brick 300 from what it digs. Do not repeat: the 303 count, the 3-of-11 finding, duet's 33 s, the summary-key finding — each was said once. Watch: whether the 09:00 morning wake still carries the silence clause, and what the 18:00 evening liveness note looks like in its run record; which "Failed" he saw on screen is still unpinned.
+Later wakes today mend brick 300 with what they dig. Do not repeat: the 6-of-16 count, the homonym. Watch: whether he mends the Camus note or the graph (then the brick's "none" needs a dated correction, not an edit); whether the 09:00 morning wake still carries the silence clause; the 18:00 liveness note in its run record; which "Failed" he saw on screen.
 
