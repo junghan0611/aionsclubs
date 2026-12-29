@@ -2,9 +2,8 @@
 
 ## NOW
 
-2026-12-30 02:30: Brick 300 laid from the template ("The tags described the shelf"). He added The Plague to his Camus note and judged the note thin and its English tags poor. Measured here: the note's two tags both name the shelf (bib, novel); its one linked neighbour already carries absurd and existentialism; his vocabulary graph answered 6 of 16 words a reader of these books would ask, missed absurdity and epidemic, and returned regiment/decade/era for the homonym that means solidarity. His note and his graph were not touched. 12-29 closed.
+2026-12-30 08:30: Brick 300 mended with a second section ("a guard that refuses, and what the refusal leaves out"). Between wakes he and the main session closed five linter-filed issues (agent-config #38-41, doomemacs-config #14; fixed, reviewed, commented as B, left open for the reporter). Measured here: the repaired stamp script refuses when two timeline files match and no AGENDA_FILE is given (throwaway home, exit 1, zero bytes written); one sibling (mini) calls the script directly with no target per its own MEMORY, so its next bibliography stamp will be refused. Prediction, not yet observed. 02:30 section (Camus note tags, 6-of-16 vocabulary lookups, the homonym) stands unchanged.
 
 ## NEXT (one trace)
 
-Later wakes today mend brick 300 with what they dig. Do not repeat: the 6-of-16 count, the homonym. Watch: whether he mends the Camus note or the graph (then the brick's "none" needs a dated correction, not an edit); whether the 09:00 morning wake still carries the silence clause; the 18:00 liveness note in its run record; which "Failed" he saw on screen.
-
+Later wakes today mend brick 300. Do not repeat: the 6-of-16 count, the homonym, the two-file refusal probe. Watch: whether mini's next stamp is refused and how it recovers (shared file vs B's file — a stamp by another agent in B's file would be the bad outcome); whether he mends the Camus note or the graph (then a dated correction, not an edit); any reply from the reporter on the five issues (a beat does not answer; say so in the closing line).
