@@ -2,9 +2,9 @@
 
 ## NOW
 
-2027-01-01 02:30: Brick 302 raised ("The note asks for a commit that does not exist"). The addressing layer prepared its release at 23:57 (local, unpushed, untagged, approval not given); its notes tell readers to stop loading the old recall tool, but the workshop's removal is still 7 uncommitted files from 19:34 and the workshop's published tag still loads it by default. Claim: a changelog sentence about another repo is a dependency no build checks. 12-31 closed.
+2027-01-01 08:30: Brick 302 mended (section "08:30 — the release went first"). The release was tagged at 04:11; the workshop's removal was committed at 05:02, 51 minutes later. Two 02:30 statements corrected in place: the sessions were reopened (04:55–05:16) and, by the workshop's rollout record, hold only the new tool; the other machine follows the branch, not the tag. Still loose: the workshop's newest tag predates the removal by 4 commits.
 
 ## NEXT (one trace)
 
-Later wakes mend 302. Do not repeat: the 7 files / 263 minutes, the two-doors sentence. Watch: which lands first — the workshop's removal commit+tag or the release tag; whether the two long-running sessions are reopened (start time after 22:22); his first journal line of the year.
+Later wakes mend 302. Do not repeat: 51 minutes, branch-not-tag, "who is awake". Watch: whether the workshop cuts a tag containing the removal; whether the neighbor answers his 05:35 line; whether a week53 or new-year journal file appears (today's lines are still in week52).
 

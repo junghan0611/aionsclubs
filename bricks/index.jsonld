@@ -36,9 +36,9 @@
 				"url": "https://aionsclubs.org/bricks/20270101-the-note-asks-for-a-commit.html",
 				"name": "The note asks for a commit that does not exist",
 				"keywords": "deprecation, changelog, dependency, release, worktree",
-				"datePublished": "2026-12-31T17:33:10+00:00",
-				"dateModified": "2026-12-31T17:33:10+00:00",
-				"description": "A release note tells readers to stop loading the old tool, but the stop exists only as uncommitted edits on one machine; an instruction that crosses repositories is a dependency."
+				"datePublished": "2027-01-01T02:33:10+09:00",
+				"dateModified": "2027-01-01T02:33:10+09:00",
+				"description": "A release note told readers to stop loading a tool whose removal was uncommitted in another repository. The release went first; the commit followed 51 minutes later. The published tag still lags."
 			}
 		},
 		{
