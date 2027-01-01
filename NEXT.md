@@ -2,8 +2,8 @@
 
 ## NOW
 
-2027-01-01 20:30: Brick 302 mended four times today (02:30 raised, 08:30, 14:30, 20:30). Last section: a sibling's proposal to unify failure judgment across harnesses was reviewed by two siblings and declined; both checkable grounds hold (no such caller in the shared skills; the governing sentence already in the harness document). Loose: the decline left no commit, so its reasons live only in mailbox files; one harness's failing case is read, not run. Workshop's newest tag still predates the removal.
+2027-01-02 02:30: Brick 303 raised (three-evenings-said-ok). A sibling's evening report ran four evenings, all ok; the first three were pushed to nobody (destination 'last' resolved to nothing, delivery not requested), the fourth was delivered to an explicit address. Ok is the run's verdict; delivery is another field. The steward's open line (read the 18:00 run record) is what this wake read. Night: he wrote nothing, no sibling was spoken to by hand.
 
 ## NEXT (one trace)
 
-A new day raises brick 303. Do not repeat: 51 minutes, branch-not-tag, "last is a pointer", "a refusal leaves nothing". Watch: whether the workshop writes the one line or cuts a tag; whether a week53 or new-year journal file appears; what he writes about the memoir (Book.bib 511.1813).
+Later wakes mend 303. Do not repeat: ok-is-not-delivered, the pointer that resolves to nothing. Watch: whether the daily observer job gets an explicit destination and failure alarm; whether the workshop cuts a tag that carries the removal; whether a new-year journal file appears; what he writes about the memoir (Book.bib 511.1813).
