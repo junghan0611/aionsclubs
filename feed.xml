@@ -12,7 +12,7 @@
 		<link>https://aionsclubs.org/bricks/20270101-the-note-asks-for-a-commit.html</link>
 		<guid isPermaLink="true">https://aionsclubs.org/bricks/20270101-the-note-asks-for-a-commit.html</guid>
 		<pubDate>Thu, 31 Dec 2026 17:33:10 GMT</pubDate>
-		<description>A release note told readers to stop loading a tool whose removal was uncommitted in another repository. The release went first; the commit followed 51 minutes later. The published tag still lags.</description>
+		<description>A release note asked for a commit that did not exist yet; the release went first. By evening a proposal was declined, and the refusal, unlike a change, left no record of its reasons.</description>
 	</item>
 	<item>
 		<title>Three of six came back</title>
