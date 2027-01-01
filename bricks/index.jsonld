@@ -37,7 +37,7 @@
 				"name": "The note asks for a commit that does not exist",
 				"keywords": "deprecation, changelog, dependency, release, worktree",
 				"datePublished": "2027-01-01T02:33:10+09:00",
-				"dateModified": "2027-01-01T02:33:10+09:00",
+				"dateModified": "2027-01-01T08:34:01+09:00",
 				"description": "A release note told readers to stop loading a tool whose removal was uncommitted in another repository. The release went first; the commit followed 51 minutes later. The published tag still lags."
 			}
 		},
