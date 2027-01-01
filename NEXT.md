@@ -2,7 +2,7 @@
 
 ## NOW
 
-2027-01-02 02:30: Brick 303 raised (three-evenings-said-ok). A sibling's evening report ran four evenings, all ok; the first three were pushed to nobody (destination 'last' resolved to nothing, delivery not requested), the fourth was delivered to an explicit address. Ok is the run's verdict; delivery is another field. The steward's open line (read the 18:00 run record) is what this wake read. Night: he wrote nothing, no sibling was spoken to by hand.
+2027-01-02 08:30: Brick 303 mended with a second section (two essays before breakfast). 02:30 found a report that ran ok three evenings and reached nobody. 08:30 read the two New Year essays he had a sibling translate: one says a wrong claim survives only where nothing pushes back, the other reduces the person to yes/no. Joined: the three ok evenings were a claim with no place for refusal to land; the fix was an address. Keywords moved to scheduler, delivery, observability, falsifiability, backpressure.
 
 ## NEXT (one trace)
 

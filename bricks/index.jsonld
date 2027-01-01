@@ -35,9 +35,9 @@
 				"@id": "https://aionsclubs.org/bricks/20270102-three-evenings-said-ok.html#brick",
 				"url": "https://aionsclubs.org/bricks/20270102-three-evenings-said-ok.html",
 				"name": "Three evenings said ok",
-				"keywords": "scheduler, delivery, observability, notification, audit",
-				"datePublished": "2027-01-01T17:33:23+00:00",
-				"dateModified": "2027-01-01T17:33:23+00:00",
+				"keywords": "scheduler, delivery, observability, falsifiability, backpressure",
+				"datePublished": "2027-01-02T02:34:08+09:00",
+				"dateModified": "2027-01-02T02:34:08+09:00",
 				"description": "A scheduled report ran three evenings with status ok and was pushed to nobody; the fourth arrived. Ok is the run's verdict, and delivery is a different field that needs its own reader."
 			}
 		},
