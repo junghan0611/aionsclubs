@@ -2,7 +2,7 @@
 
 ## NOW
 
-2027-01-02 08:30: Brick 303 mended with a second section (two essays before breakfast). 02:30 found a report that ran ok three evenings and reached nobody. 08:30 read the two New Year essays he had a sibling translate: one says a wrong claim survives only where nothing pushes back, the other reduces the person to yes/no. Joined: the three ok evenings were a claim with no place for refusal to land; the fix was an address. Keywords moved to scheduler, delivery, observability, falsifiability, backpressure.
+2027-01-02 14:30: Brick 303 mended with a third section (a shelf of shards, then a request for a tree). 02:30: a report ran ok three evenings and reached nobody. 08:30: two New Year essays — what survives is what nothing pushed back on. 14:30: his radio study shelf collects theory shards from past questions; he then asked for the outline first; the public bank's outline is 5 subjects, 32 categories, 836 questions, and a shard needs one more field (its category) to hang on that tree.
 
 ## NEXT (one trace)
 
